@@ -1,0 +1,3458 @@
+[
+ {
+  "namespace": "",
+  "key": "7765E926429072CBAA06BBB9EBD73D1B",
+  "source": "error delete zombie spawner",
+  "asset": "halloween/janeHalloween/objects/janeHalloween.uexp"
+ },
+ {
+  "namespace": "",
+  "key": "1329145D4478C8AA9A3790A53B03B3CE",
+  "source": "Not yet! Let the boss aurafarm",
+  "asset": "halloween/janeHalloween/objects/janeHalloween.uexp"
+ },
+ {
+  "namespace": "",
+  "key": "3D7C0FD94A0E16A3C89E8C8DCDE76804",
+  "source": "SUPER BINGUS",
+  "asset": "halloween/janeHalloween/objects/janeHalloween.uexp"
+ },
+ {
+  "namespace": "",
+  "key": "B674C7E0496ADB9EE56C4290BD8D08D8",
+  "source": "whos at my door?... WHOS AT MY DOOR??!",
+  "asset": "halloween/misc/list_totLines.uexp"
+ },
+ {
+  "namespace": "",
+  "key": "D0B308CC4256615FB82A529CDF96E3B4",
+  "source": "HERE! TAKE THESE CANDY! TAKE THEM AND GO! GOOO!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!11111",
+  "asset": "halloween/misc/list_totLines.uexp"
+ },
+ {
+  "namespace": "",
+  "key": "518B19444E488B033F193EABA7439C19",
+  "source": "Hey, you here to deliver my pizza? Ohhh you're a trick or treater!... I'm sorry",
+  "asset": "halloween/misc/list_totLines.uexp"
+ },
+ {
+  "namespace": "",
+  "key": "CEE75036445CCBEEC2212FBA9AA9353A",
+  "source": "Here you go! Ba careful of the razor blades. People been putting them in stuff lately.",
+  "asset": "halloween/misc/list_totLines.uexp"
+ },
+ {
+  "namespace": "",
+  "key": "DCAD819B48EFBA35166991B5A83AC3C1",
+  "source": "Hey! Happy Hallo-Wow! You're a full, full person...full grown person.",
+  "asset": "halloween/misc/list_totLines.uexp"
+ },
+ {
+  "namespace": "",
+  "key": "21CABAEB4E5F0650111032A167FBE5A8",
+  "source": "I'd do the \"you're too old for this\" kind of deal but I'm...the confrontation is not worth it to me, have a wonderful spook day.",
+  "asset": "halloween/misc/list_totLines.uexp"
+ },
+ {
+  "namespace": "",
+  "key": "294A30034371688B5BD907964C8CED73",
+  "source": "Heyy! Cool costume! Hang on let me see if i have some ariral yogurt... Ah god they dont make this stuff anymore. God i misss it...",
+  "asset": "halloween/misc/list_totLines.uexp"
+ },
+ {
+  "namespace": "",
+  "key": "E4380FC24931993EF9EE5D9AFD9DAE3A",
+  "source": "Alright you enjoy that. Hey,  tell Argemia i said hi!",
+  "asset": "halloween/misc/list_totLines.uexp"
+ },
+ {
+  "namespace": "",
+  "key": "3C7FA9F9440635A809B701A3EA10860B",
+  "source": "Well aren't you precious...",
+  "asset": "halloween/misc/list_totLines.uexp"
+ },
+ {
+  "namespace": "",
+  "key": "6E6EA15D453B97BC413BB8AB4058AAC3",
+  "source": "There you go! Don't eaet it all at once now! Trust me, it's a bad idea.",
+  "asset": "halloween/misc/list_totLines.uexp"
+ },
+ {
+  "namespace": "",
+  "key": "4FC9395F410214A9CB99729C083D9553",
+  "source": "Oh my gosh! Happy halloween! Your costume is so cute!...\r\n...it... it's not a costume?... okay...",
+  "asset": "halloween/misc/list_totLines.uexp"
+ },
+ {
+  "namespace": "",
+  "key": "4B361CD14ECF2BE8D81122A033944ED7",
+  "source": "Well.. here's your candy anyway, byee!",
+  "asset": "halloween/misc/list_totLines.uexp"
+ },
+ {
+  "namespace": "",
+  "key": "1DF7A248472E4313B1AAFC8839CA91DD",
+  "source": "WAH! Did i scare you?",
+  "asset": "halloween/misc/list_totLines.uexp"
+ },
+ {
+  "namespace": "",
+  "key": "4163A11C47D6133C1A982C83E3C24A56",
+  "source": "Alright, now, get off my lawn and go do voices of the void!",
+  "asset": "halloween/misc/list_totLines.uexp"
+ },
+ {
+  "namespace": "",
+  "key": "98D5331044A850BDCD502B866739D8AA",
+  "source": "a whole load of stuff lmao",
+  "asset": "halloween/misc/list_totLines.uexp"
+ },
+ {
+  "namespace": "",
+  "key": "01A061034E934A100E543B8653112759",
+  "source": "happy birthday half life 2",
+  "asset": "halloween/misc/list_totLines.uexp"
+ },
+ {
+  "namespace": "",
+  "key": "73C9C12C4646679371A07897D48EBF94",
+  "source": "?",
+  "asset": "halloween/misc/list_totLines.uexp"
+ },
+ {
+  "namespace": "",
+  "key": "2DD091B449C36593E873D1B3EA2852B7",
+  "source": "?",
+  "asset": "halloween/misc/list_totLines.uexp"
+ },
+ {
+  "namespace": "",
+  "key": "5FA1FC784AC21159B86E1AAD02F9C075",
+  "source": "Yooo you look sick!",
+  "asset": "halloween/misc/list_totLines.uexp"
+ },
+ {
+  "namespace": "",
+  "key": "DFE758EF49C979FB2346C0926362EA08",
+  "source": "Anyway i have chocolate bars candy corn popcorn biscits qweqwegfddfnjhtte98578785508,,v..,,.,.",
+  "asset": "halloween/misc/list_totLines.uexp"
+ },
+ {
+  "namespace": "",
+  "key": "5A7BDD8F414579463B8D3D82326A9D0E",
+  "source": "Hey m8 nice costume!",
+  "asset": "halloween/misc/list_totLines.uexp"
+ },
+ {
+  "namespace": "",
+  "key": "24449710468D84CEEB07578E9F6644A5",
+  "source": "Here have some candy (line too long to fit in this stupid ass excuse of thee subtitles) *gets attacked by emu*",
+  "asset": "halloween/misc/list_totLines.uexp"
+ },
+ {
+  "namespace": "",
+  "key": "83C356C2428874C18C0C328B6702498D",
+  "source": "placeholder",
+  "asset": "halloween/misc/list_totLines.uexp"
+ },
+ {
+  "namespace": "",
+  "key": "81364E9E48A9B961DC5CB286A24383F8",
+  "source": "placeholder",
+  "asset": "halloween/misc/list_totLines.uexp"
+ },
+ {
+  "namespace": "",
+  "key": "2D88B1E948FF799E4629119078805F7E",
+  "source": "whoareyouandwhatareyouwant",
+  "asset": "halloween/misc/list_totLines.uexp"
+ },
+ {
+  "namespace": "",
+  "key": "C251C16F4075E8AC616ED8BDEB541B38",
+  "source": "HAPPY HALLOWEEN!",
+  "asset": "halloween/misc/list_totLines.uexp"
+ },
+ {
+  "namespace": "",
+  "key": "B8CC8D8641B90CBB4129BCAAE5A3FB2E",
+  "source": "Oh and who are you supposed to be?",
+  "asset": "halloween/misc/list_totLines.uexp"
+ },
+ {
+  "namespace": "",
+  "key": "7D6B65444793F2FC6DCE4A931626590C",
+  "source": "This is the best one i got, have it.",
+  "asset": "halloween/misc/list_totLines.uexp"
+ },
+ {
+  "namespace": "",
+  "key": "68BE618041ED29D13F0DC49E826BCF36",
+  "source": "huughh, who could it be at this hour.. trick or treaters???",
+  "asset": "halloween/misc/list_totLines.uexp"
+ },
+ {
+  "namespace": "",
+  "key": "6C717CFB4031D11E3D70349CA789D794",
+  "source": "mmgfghghhuuuhh here, take this",
+  "asset": "halloween/misc/list_totLines.uexp"
+ },
+ {
+  "namespace": "",
+  "key": "B2A42E9941D23B13908FB48287FAD007",
+  "source": "wow you look....... uhh.... uh..........",
+  "asset": "halloween/misc/list_totLines.uexp"
+ },
+ {
+  "namespace": "",
+  "key": "0DF5BFA94D8E86E0AE5F148FFAE5261F",
+  "source": "just take it",
+  "asset": "halloween/misc/list_totLines.uexp"
+ },
+ {
+  "namespace": "",
+  "key": "AB055E514DAAEDF5C164478C9E501CD1",
+  "source": "who the hell is bothering me..... oh... who the hell are you supposed to be?",
+  "asset": "halloween/misc/list_totLines.uexp"
+ },
+ {
+  "namespace": "",
+  "key": "4E0F8C7042180AC82088F88E9F153E67",
+  "source": "finee, i... i dont even like this candy anyway, have it",
+  "asset": "halloween/misc/list_totLines.uexp"
+ },
+ {
+  "namespace": "",
+  "key": "BBD41905472E5B7D40B8188D4C3F8C6A",
+  "source": "god i hope its my pizza... ugh, thats a bad costume, uh happy halloween, take the candy",
+  "asset": "halloween/misc/list_totLines.uexp"
+ },
+ {
+  "namespace": "",
+  "key": "9ED991974782AEAB5A6B61B6C88E78F7",
+  "source": "please leave",
+  "asset": "halloween/misc/list_totLines.uexp"
+ },
+ {
+  "namespace": "",
+  "key": "CF9858D1416D95D7BE534BBB635365FC",
+  "source": "Hey uh, look, we uh ran out of voicelines, so you should really go check out the murderhouse now",
+  "asset": "halloween/misc/list_totLines.uexp"
+ },
+ {
+  "namespace": "",
+  "key": "CA4C468C4D4C4027CFB7C8A601E0A289",
+  "source": "alright we roll out the hand animation, now off you go, play the halloween thing!",
+  "asset": "halloween/misc/list_totLines.uexp"
+ },
+ {
+  "namespace": "",
+  "key": "912FF9294F9E637E00254C85AEEA52C8",
+  "source": "listen, this needs to stop, cus hes gonna fuckin show up again",
+  "asset": "halloween/misc/list_totLines.uexp"
+ },
+ {
+  "namespace": "",
+  "key": "3CAC541145074DEC0F4630B5C6CED7E7",
+  "source": "seriously, go, dont say i didnt warned you. Go look for the muorduorhaus or whatever",
+  "asset": "halloween/misc/list_totLines.uexp"
+ },
+ {
+  "namespace": "",
+  "key": "2AAFEE834CE11896646E0087B9C2CE0B",
+  "source": "Howdy howdy friend",
+  "asset": "halloween/misc/list_totLines.uexp"
+ },
+ {
+  "namespace": "",
+  "key": "4464FD044319F1B7C8E818B4CBC960CE",
+  "source": "I saved the best just for you!",
+  "asset": "halloween/misc/list_totLines.uexp"
+ },
+ {
+  "namespace": "",
+  "key": "9EE9F8D2466ED8FB8D5B08A9CA98559D",
+  "source": "Trick or treat? hmh",
+  "asset": "halloween/misc/list_totLines.uexp"
+ },
+ {
+  "namespace": "",
+  "key": "5F8A479642BAA990B5B163AC5353E8A4",
+  "source": "Have a nice night! Byee!",
+  "asset": "halloween/misc/list_totLines.uexp"
+ },
+ {
+  "namespace": "",
+  "key": "25D858D24CB8EB8FF20611AB2C29DD24",
+  "source": "hello?... hello?... opp, please just take it! Take it and leave!",
+  "asset": "halloween/misc/list_totLines.uexp"
+ },
+ {
+  "namespace": "",
+  "key": "3876563C4DC0324BE47BEEA9A187B1EA",
+  "source": "Please just take it! Take it and leave!",
+  "asset": "halloween/misc/list_totLines.uexp"
+ },
+ {
+  "namespace": "",
+  "key": "DA8549D14E49AA8461B7AA92F47CA745",
+  "source": "Well well well... look what we have here.\r\nWell if it isn't somebody who wants something special tonight.\r\nit's not that i expecting you or anything, you better like what i giving you here, huh!",
+  "asset": "halloween/misc/list_totLines.uexp"
+ },
+ {
+  "namespace": "",
+  "key": "48D81F3E4D44B665FA8F4A8C3BAE5B54",
+  "source": "Happy Halloween! Go! Get outta here!",
+  "asset": "halloween/misc/list_totLines.uexp"
+ },
+ {
+  "namespace": "",
+  "key": "9F1DB5A1428CA62E2FFE0C90457C199B",
+  "source": "Heyyy happy halloween kids OHH!... oh... man they really do grow up fast these days don't they. Anyway",
+  "asset": "halloween/misc/list_totLines.uexp"
+ },
+ {
+  "namespace": "",
+  "key": "48C655A74BD9C12FB922708403A3F34E",
+  "source": "Here you go \"kids\" heres you candy, eh, and you kids stay in the hood alright?\r\nYou know... if you keep wandering around... a Crooked Otto might getcha!\r\n*Crooked Otto legend*",
+  "asset": "halloween/misc/list_totLines.uexp"
+ },
+ {
+  "namespace": "",
+  "key": "F528500B48D7032E3B6237BB0110F6A1",
+  "source": "add to startup error",
+  "asset": "halloween/objects/evilbook.uexp"
+ },
+ {
+  "namespace": "",
+  "key": "CB455BD8422C172D339FE4A7C8B7D56F",
+  "source": "There it is...",
+  "asset": "halloween/objects/friendNpc.uexp"
+ },
+ {
+  "namespace": "",
+  "key": "010F14A24CC27C3A9781E4AEDA3ACECE",
+  "source": "The 'murderhouse'",
+  "asset": "halloween/objects/friendNpc.uexp"
+ },
+ {
+  "namespace": "",
+  "key": "3945600B44C1389DA1F2FBA6666D7239",
+  "source": "so many murders happened here...",
+  "asset": "halloween/objects/friendNpc.uexp"
+ },
+ {
+  "namespace": "",
+  "key": "A042959A48B309294DD5A58AE20159A7",
+  "source": "what do you mean \"murders\"?",
+  "asset": "halloween/objects/friendNpc.uexp"
+ },
+ {
+  "namespace": "",
+  "key": "018E3C1048F74B77BDF3DDA855424CD1",
+  "source": "How long has this building even been here?",
+  "asset": "halloween/objects/friendNpc.uexp"
+ },
+ {
+  "namespace": "",
+  "key": "696D5AC34DBED7A680894E94088AD55C",
+  "source": "Let's see if we can figure out what happened",
+  "asset": "halloween/objects/friendNpc.uexp"
+ },
+ {
+  "namespace": "",
+  "key": "3F0DABAF4C11C8AA0BD7889FB0E96A34",
+  "source": "This is some scooby do shit, lets get back to our candy business, we need to go to work tomorrow.",
+  "asset": "halloween/objects/friendNpc.uexp"
+ },
+ {
+  "namespace": "",
+  "key": "7F99331B4ADC0122C438ED9AE01ADD55",
+  "source": "If you find any clues, bring them back to me!",
+  "asset": "halloween/objects/friendNpc.uexp"
+ },
+ {
+  "namespace": "",
+  "key": "FBBFECBE46EF8AB89C1A5EB284ED0817",
+  "source": "What clues..? ughh okay fine, if I get \"murdered\" here, this will be on you!",
+  "asset": "halloween/objects/friendNpc.uexp"
+ },
+ {
+  "namespace": "",
+  "key": "3D9218E54D6040293B1EAE9DA602AD70",
+  "source": "Objective: find \"The Clue\" and bring it to your friend\r\n(LMB with a clue on a friend NPC)",
+  "asset": "halloween/objects/friendNpc.uexp"
+ },
+ {
+  "namespace": "",
+  "key": "F6A3654C462F6C4768889CA032AEDE50",
+  "source": "Are you coming trick or treating tonight?",
+  "asset": "halloween/objects/friendNpc.uexp"
+ },
+ {
+  "namespace": "",
+  "key": "FF846E9B4A9D8CA3DF306C8B62DD3AA6",
+  "source": "Huh?",
+  "asset": "halloween/objects/friendNpc.uexp"
+ },
+ {
+  "namespace": "",
+  "key": "F49C35024BB3A9DB5733968B536A10C4",
+  "source": "Hey! Look out the window!",
+  "asset": "halloween/objects/friendNpc.uexp"
+ },
+ {
+  "namespace": "",
+  "key": "48D3C8404D913BCE65D22B9B90DB2580",
+  "source": "Damn you're already here?",
+  "asset": "halloween/objects/friendNpc.uexp"
+ },
+ {
+  "namespace": "",
+  "key": "4A5339154F446ED607E37FB02D51877D",
+  "source": "Hurry up, put on your costume and let's go!",
+  "asset": "halloween/objects/friendNpc.uexp"
+ },
+ {
+  "namespace": "",
+  "key": "7DAFC0454BC8987A56232CAA3BA5984C",
+  "source": "Fine fine okay! Give me a minute.",
+  "asset": "halloween/objects/friendNpc.uexp"
+ },
+ {
+  "namespace": "",
+  "key": "BD63F9824A84698954CED1A14D8E9665",
+  "source": "Objective: get the costume and go outside\r\n(bump into the drawer to get the costume)",
+  "asset": "halloween/objects/friendNpc.uexp"
+ },
+ {
+  "namespace": "",
+  "key": "FF95001B4A6FE67E6C9BD186A43016EA",
+  "source": "Took you long enough",
+  "asset": "halloween/objects/friendNpc.uexp"
+ },
+ {
+  "namespace": "",
+  "key": "ABE25811430182DADE4C0795D62942F0",
+  "source": "Dude, it's been like five seconds.",
+  "asset": "halloween/objects/friendNpc.uexp"
+ },
+ {
+  "namespace": "",
+  "key": "A877BFC044B4400EB6BD04A407A60CFF",
+  "source": "Let's go trick or treating already",
+  "asset": "halloween/objects/friendNpc.uexp"
+ },
+ {
+  "namespace": "",
+  "key": "3B5AAD59420D3F2E50109597703F35E4",
+  "source": "Okay okay, you are so impatient.",
+  "asset": "halloween/objects/friendNpc.uexp"
+ },
+ {
+  "namespace": "",
+  "key": "81FF080142606B70D9E172B8309997E7",
+  "source": "Objective: tirck or treat!",
+  "asset": "halloween/objects/friendNpc.uexp"
+ },
+ {
+  "namespace": "",
+  "key": "6E4483124A46E89EC1BFF5930FD40A1F",
+  "source": "Hmmm... I see...",
+  "asset": "halloween/objects/friendNpc.uexp"
+ },
+ {
+  "namespace": "",
+  "key": "1C009C194BAF519319E62DB0B0658F73",
+  "source": "What does it say?",
+  "asset": "halloween/objects/friendNpc.uexp"
+ },
+ {
+  "namespace": "",
+  "key": "114530A545D935B387400B9EC47E23CB",
+  "source": "It sounds like some kind of “Evil book of... Absolute Evil”, is around here somewhere...",
+  "asset": "halloween/objects/friendNpc.uexp"
+ },
+ {
+  "namespace": "",
+  "key": "FDA82BD545BD2937F3A93CBB8EA7870D",
+  "source": "wh...",
+  "asset": "halloween/objects/friendNpc.uexp"
+ },
+ {
+  "namespace": "",
+  "key": "85169E02401D415C30E0DDB915707B57",
+  "source": "the 'murderbarn'... ",
+  "asset": "halloween/objects/friendNpc.uexp"
+ },
+ {
+  "namespace": "",
+  "key": "D91409A04DEEF39625D884BF4F2F98EF",
+  "source": "On a 'murderfarm'...",
+  "asset": "halloween/objects/friendNpc.uexp"
+ },
+ {
+  "namespace": "",
+  "key": "3226DCB143E833FD40B361AA118913B7",
+  "source": "WHAT ARE YOU TALKING ABOUT???!",
+  "asset": "halloween/objects/friendNpc.uexp"
+ },
+ {
+  "namespace": "",
+  "key": "341CA496473B130D57263FB1F390803F",
+  "source": "Hey! I know where this place is! Follow me!",
+  "asset": "halloween/objects/friendNpc.uexp"
+ },
+ {
+  "namespace": "",
+  "key": "813D83B847ECAEC035C4F3A79288714C",
+  "source": "Oh my god man are you possessed or something?? Jesus christ why are you running??",
+  "asset": "halloween/objects/friendNpc.uexp"
+ },
+ {
+  "namespace": "",
+  "key": "0F0C8C1444968943740AD4956804A7A8",
+  "source": "Objective: follow your friend",
+  "asset": "halloween/objects/friendNpc.uexp"
+ },
+ {
+  "namespace": "",
+  "key": "736DBF2C4FAFDA10CC1DA9B050E75EF2",
+  "source": "Objective: follow the trail",
+  "asset": "halloween/objects/friendNpc.uexp"
+ },
+ {
+  "namespace": "",
+  "key": "426E92F04FC12D3AF904C99AC94B451E",
+  "source": "My goodness...",
+  "asset": "halloween/objects/friendNpc.uexp"
+ },
+ {
+  "namespace": "",
+  "key": "12892FF14BD0F470ED3A4B8830C213C4",
+  "source": "This satanic book thing has completely wormed it's way into his skull... I swear, if some shit jumps out of the bushes and eats me...",
+  "asset": "halloween/objects/friendNpc.uexp"
+ },
+ {
+  "namespace": "",
+  "key": "2B9F29BD4B9855AE84261087C8609B69",
+  "source": "Though, I am kind of curious on the whole 'murder mystery' and 'evil tomes' situation... Quick look can't hurt, right",
+  "asset": "halloween/objects/friendNpc.uexp"
+ },
+ {
+  "namespace": "",
+  "key": "BCADFDD047A04EAC29BC20B061A60926",
+  "source": "I know a place we could check out...",
+  "asset": "halloween/objects/friendNpc.uexp"
+ },
+ {
+  "namespace": "",
+  "key": "0278EA1D4EF5FCE5B33C808FE67ABE9C",
+  "source": "I call it...",
+  "asset": "halloween/objects/friendNpc.uexp"
+ },
+ {
+  "namespace": "",
+  "key": "A1EB9E5741EC5F990E3F68A456FF34EC",
+  "source": "The 'murderhouse'",
+  "asset": "halloween/objects/friendNpc.uexp"
+ },
+ {
+  "namespace": "",
+  "key": "DB92C6D64777463CC05E51AF4FBA75F4",
+  "source": "Huh?",
+  "asset": "halloween/objects/friendNpc.uexp"
+ },
+ {
+  "namespace": "",
+  "key": "70379E0C478924685621788D5C411162",
+  "source": "letscheckitout",
+  "asset": "halloween/objects/friendNpc.uexp"
+ },
+ {
+  "namespace": "",
+  "key": "53EDCCA84B32F9FCAB9EDE8496EFF39E",
+  "source": "What are you even talking about?",
+  "asset": "halloween/objects/friendNpc.uexp"
+ },
+ {
+  "namespace": "",
+  "key": "20B2CCF64353C2150B3B66936DD9896E",
+  "source": "Follow me!",
+  "asset": "halloween/objects/friendNpc.uexp"
+ },
+ {
+  "namespace": "",
+  "key": "7C107F27450EF02B1AD30CA9959D1F33",
+  "source": "O-okay?",
+  "asset": "halloween/objects/friendNpc.uexp"
+ },
+ {
+  "namespace": "",
+  "key": "6962BDDE4ADA5DB9251BACA0984D3887",
+  "source": "Objective: follow your friend",
+  "asset": "halloween/objects/friendNpc.uexp"
+ },
+ {
+  "namespace": "",
+  "key": "181CBDAC4E804BC27F15C2818020DE94",
+  "source": "Side objective: continue trick or treating",
+  "asset": "halloween/objects/friendNpc.uexp"
+ },
+ {
+  "namespace": "",
+  "key": "E571BFFD466BDF1DF5DC4490C38089FD",
+  "source": "What?",
+  "asset": "halloween/objects/friendNpc.uexp"
+ },
+ {
+  "namespace": "",
+  "key": "81E01AB948DA3690AAF1E0A85D462CF2",
+  "source": "Yo",
+  "asset": "halloween/objects/friendNpc.uexp"
+ },
+ {
+  "namespace": "",
+  "key": "F5B0DCAF431076E4F0A085A8D3F51BC3",
+  "source": "WHAT THE FUCK?? WHERE ARE YOU GOING??",
+  "asset": "halloween/objects/friendNpc.uexp"
+ },
+ {
+  "namespace": "",
+  "key": "DE2C7FDA4FBA343DF0B57698D513D681",
+  "source": "Yeah sure, into the forest we go, great!",
+  "asset": "halloween/objects/friendNpc.uexp"
+ },
+ {
+  "namespace": "",
+  "key": "E5A32DEB422CC519B4ED1A904EC1F73C",
+  "source": "I am going to kill you man.",
+  "asset": "halloween/objects/friendNpc.uexp"
+ },
+ {
+  "namespace": "",
+  "key": "D6F37238427EF0EE89076DAB008DA48C",
+  "source": "fin (land)",
+  "asset": "halloween/objects/friendNpc.uexp"
+ },
+ {
+  "namespace": "",
+  "key": "98C98AE0405CDEFC57163FA3C4FADFFE",
+  "source": "That's the trail to the farm, let's go!",
+  "asset": "halloween/objects/friendNpc.uexp"
+ },
+ {
+  "namespace": "",
+  "key": "3B8B6ED74F91804D65150E9F51FA6B89",
+  "source": "Yoo! Did you see that? That was CRAZY!!",
+  "asset": "halloween/objects/friendNpc.uexp"
+ },
+ {
+  "namespace": "",
+  "key": "DE0AC5D244507CA7674431A83458E235",
+  "source": "Shit, I gotta go... But you're not too scared to keep going, right? Okaybyegoodluck!",
+  "asset": "halloween/objects/friendNpc.uexp"
+ },
+ {
+  "namespace": "",
+  "key": "F2F23130467E8C39145BB3B5E811B40D",
+  "source": "persistent file error",
+  "asset": "halloween/objects/friendNpc.uexp"
+ },
+ {
+  "namespace": "",
+  "key": "FFA0676A48D89B9D8E87EC85459DC0E6",
+  "source": "dont break the game",
+  "asset": "halloween/objects/friendNpc.uexp"
+ },
+ {
+  "namespace": "",
+  "key": "4EDB14F74D7B3AC43A8E259327F9DEA0",
+  "source": "[{char}]: {text}",
+  "asset": "halloween/objects/friendNpc.uexp"
+ },
+ {
+  "namespace": "",
+  "key": "7C23ED52482FBE9DD663B4BCA251C2DC",
+  "source": "Friend NPC got stuck! Teleport to the target",
+  "asset": "halloween/objects/friendNpc.uexp"
+ },
+ {
+  "namespace": "",
+  "key": "9D8A03854A43EB1B2C8024A76139EF21",
+  "source": "Collected {a}/{b} stars",
+  "asset": "halloween/objects/halloween26_master.uexp"
+ },
+ {
+  "namespace": "",
+  "key": "DD94A3DA41D5248881720B92EFA3E2AE",
+  "source": "Candies obtained: {a}",
+  "asset": "halloween/objects/halloween26_master.uexp"
+ },
+ {
+  "namespace": "",
+  "key": "292CFE0143C9E2AD68C34597992120C9",
+  "source": "+{a} points",
+  "asset": "halloween/objects/halloweenZombieAttack.uexp"
+ },
+ {
+  "namespace": "",
+  "key": "F0B5F6814A0DF2CCA0E6D58244F66B69",
+  "source": "+{a} hp",
+  "asset": "halloween/objects/healthOrb.uexp"
+ },
+ {
+  "namespace": "",
+  "key": "8D6C6C84444DF26C2A917792B97D21DE",
+  "source": "Full health",
+  "asset": "halloween/objects/healthOrb.uexp"
+ },
+ {
+  "namespace": "",
+  "key": "A26A5A8F439192E46A277186E0A5CAC0",
+  "source": "???",
+  "asset": "halloween/objects/houseNpc.uexp"
+ },
+ {
+  "namespace": "",
+  "key": "55358A8E48329516045DD3A8519FC047",
+  "source": "???!!",
+  "asset": "halloween/objects/houseNpc.uexp"
+ },
+ {
+  "namespace": "",
+  "key": "7654211342DC6E35B39EECA06FE16280",
+  "source": "placeholder",
+  "asset": "halloween/objects/houseNpc.uexp"
+ },
+ {
+  "namespace": "",
+  "key": "D255C269407C2AECADA7DBA86D4F5282",
+  "source": "placeholder",
+  "asset": "halloween/objects/houseNpc.uexp"
+ },
+ {
+  "namespace": "",
+  "key": "D5E57BA04FC06A433990C2AD1894B114",
+  "source": "Hold Spacebar to skip",
+  "asset": "halloween/objects/pawnCameraPanning.uexp"
+ },
+ {
+  "namespace": "",
+  "key": "4932AFF0452B93919851BC97977B1F8A",
+  "source": "Trick or treat!",
+  "asset": "halloween/objects/suburbHouse.uexp"
+ },
+ {
+  "namespace": "",
+  "key": "1425B14043B148B7DDF1F5833A417D27",
+  "source": "(I can't trick or treat, i can sense something...)",
+  "asset": "halloween/objects/suburbHouse.uexp"
+ },
+ {
+  "namespace": "",
+  "key": "C32F7D354AE87BC54F721C8E4B7BE118",
+  "source": "(I already trick or treated this house)",
+  "asset": "halloween/objects/suburbHouse.uexp"
+ },
+ {
+  "namespace": "",
+  "key": "7232C8984AAFAA1CD17962B74EA20418",
+  "source": "no path assiggned",
+  "asset": "halloween/objects/trickerNpc.uexp"
+ },
+ {
+  "namespace": "",
+  "key": "A760EF3842F381DF6EB2E2856A67766D",
+  "source": "Jane Halloween",
+  "asset": "halloween/umg/ui_janeHealthbar.uexp"
+ },
+ {
+  "namespace": "",
+  "key": "FDE4F6D547DCD68C9B69838CCA530816",
+  "source": "Event: {ev}\r\nSender: {obj}",
+  "asset": "main/lib.uexp"
+ },
+ {
+  "namespace": "",
+  "key": "B83DCB36407C93F3672CEE82706C3A95",
+  "source": "Deprecated function: findInventoryObject",
+  "asset": "main/lib.uexp"
+ },
+ {
+  "namespace": "",
+  "key": "12C4A0D9413D7ABB837AC09080D4C4CA",
+  "source": "Failed save object",
+  "asset": "main/lib.uexp"
+ },
+ {
+  "namespace": "",
+  "key": "B81BC3404614FB056B0879950CAF6E79",
+  "source": "no global objects",
+  "asset": "main/lib.uexp"
+ },
+ {
+  "namespace": "",
+  "key": "20CBF83940647B52603331B0D1BCA953",
+  "source": "byte read fail",
+  "asset": "main/lib.uexp"
+ },
+ {
+  "namespace": "",
+  "key": "AEAEB2A0410FF94F90F292998C14BA32",
+  "source": "area file,:\r\nArea name: {areaName}\r\nArea slot path: {areaslot}",
+  "asset": "main/lib.uexp"
+ },
+ {
+  "namespace": "",
+  "key": "D17EBA784577BC4F7811329924C4FC16",
+  "source": "Could not create save object\r\nPath: {path}\r\nName: {name}",
+  "asset": "main/lib.uexp"
+ },
+ {
+  "namespace": "",
+  "key": "D5B69C284446933C2CA9D6A81EEEDDAF",
+  "source": "Could not load main",
+  "asset": "main/lib.uexp"
+ },
+ {
+  "namespace": "",
+  "key": "5F9E4CB94F1A5472641F7BA7699510CF",
+  "source": "global object not found",
+  "asset": "main/lib.uexp"
+ },
+ {
+  "namespace": "",
+  "key": "45A3CEAA41B8CBCAECC2EEBE0A494302",
+  "source": "object exists: {a}",
+  "asset": "main/mainGameInstance.uexp"
+ },
+ {
+  "namespace": "",
+  "key": "D9A511284AD668168396EB8D7E771E50",
+  "source": "could not generate the pumpkin data because im so cool and epic",
+  "asset": "main/mainGamemode.uexp"
+ },
+ {
+  "namespace": "",
+  "key": "2BEC918E4D9DC8A873EB5D853862503B",
+  "source": "Post load save",
+  "asset": "main/mainGamemode.uexp"
+ },
+ {
+  "namespace": "",
+  "key": "A4B4331C4C48249F1E77EB92AC7F5E13",
+  "source": "I cannot sleep under this stress",
+  "asset": "main/mainGamemode.uexp"
+ },
+ {
+  "namespace": "",
+  "key": "E779236A442BAAE890F3D18ABD8040A7",
+  "source": "none",
+  "asset": "main/mainGamemode.uexp"
+ },
+ {
+  "namespace": "",
+  "key": "2EBB1ADD4FAC1A42198E2EA75426EE33",
+  "source": "Deprecated function: fuckYouItem",
+  "asset": "main/mainGamemode.uexp"
+ },
+ {
+  "namespace": "",
+  "key": "EA8460644CE7433BF5E1F9B124AF62F9",
+  "source": "Deprecated function: addEquipment",
+  "asset": "main/mainGamemode.uexp"
+ },
+ {
+  "namespace": "",
+  "key": "D94E420943B9B7F8E525CDB76315AB5E",
+  "source": "Deprecated function: removeEquipment",
+  "asset": "main/mainGamemode.uexp"
+ },
+ {
+  "namespace": "",
+  "key": "0AF25F5B4A918F9B70D84886296F2F21",
+  "source": "Triggers count test:\r\nSpawned: {a}\r\nLoaded: {b}\r\nInserted: {c}",
+  "asset": "main/mainGamemode.uexp"
+ },
+ {
+  "namespace": "",
+  "key": "C1A9D31B495BBCFB7F68109E828101E1",
+  "source": "Obsolete function: saveTriggers",
+  "asset": "main/mainGamemode.uexp"
+ },
+ {
+  "namespace": "",
+  "key": "89359EC24663F728DC6831AB9CF185E5",
+  "source": "Deprecated function: saveHoldObj",
+  "asset": "main/mainGamemode.uexp"
+ },
+ {
+  "namespace": "",
+  "key": "91870AF64EF33F181BF1A7B9F4680B75",
+  "source": "Cannot load objects: current level none",
+  "asset": "main/mainGamemode.uexp"
+ },
+ {
+  "namespace": "",
+  "key": "B2491DAF4F4F3F6B3517DDB6FD82ADD7",
+  "source": "Gatherers: {a}",
+  "asset": "main/mainGamemode.uexp"
+ },
+ {
+  "namespace": "",
+  "key": "D66D323D4BBF371D1EE5B8BEFDE573DF",
+  "source": "Count test:\r\nProcessed: {a}\r\nArray len: {b}",
+  "asset": "main/mainGamemode.uexp"
+ },
+ {
+  "namespace": "",
+  "key": "DAFCDED14327D8A414D3F5BE94D880CF",
+  "source": "Obsolete function: savePrimitives",
+  "asset": "main/mainGamemode.uexp"
+ },
+ {
+  "namespace": "",
+  "key": "798D9857413D9564AEA7E6871F7B9071",
+  "source": "Obsolete data.sav detected!\r\nOld data.sav was renamed to \"data_obsolete.sav\" to prevent overwrites and other issues.\r\nIf you want to move to the old version - rename \"data_obsolete.sav\" back to \"data.sav\" in \"AppData/Local/Votv/Saved/SaveGames\"",
+  "asset": "main/mainGamemode.uexp"
+ },
+ {
+  "namespace": "",
+  "key": "269F69364AD75ED60628A1BF04763DAC",
+  "source": "No nail found",
+  "asset": "main/mainPlayer.uexp"
+ },
+ {
+  "namespace": "",
+  "key": "B9AA271C438BA1C006B833A300B099EC",
+  "source": "Cannot collect",
+  "asset": "main/mainPlayer.uexp"
+ },
+ {
+  "namespace": "",
+  "key": "003A854D4B8E94A802CEF1A56B727151",
+  "source": "deprecated function: forceDrop",
+  "asset": "main/mainPlayer.uexp"
+ },
+ {
+  "namespace": "",
+  "key": "BCBD08F64B9F4812D5C296A73E6C0C64",
+  "source": "Deprecated function: updateStrAgl",
+  "asset": "main/mainPlayer.uexp"
+ },
+ {
+  "namespace": "",
+  "key": "086C04D047179823CBBC6E954FDFEF92",
+  "source": "error take",
+  "asset": "main/mainPlayer.uexp"
+ },
+ {
+  "namespace": "",
+  "key": "1EA800E94F5CD999055D6CB0060237FA",
+  "source": "error slot invalid",
+  "asset": "main/mainPlayer.uexp"
+ },
+ {
+  "namespace": "",
+  "key": "4C09B6144FDD02E993D1B4B3D3EC980E",
+  "source": "DEPRECATED FUNCTION: collectObject",
+  "asset": "main/mainPlayer.uexp"
+ },
+ {
+  "namespace": "",
+  "key": "A226044E41F8364A10D9239A1E800263",
+  "source": "Cannot use  item from a stack bigger than 1",
+  "asset": "main/mainPlayer.uexp"
+ },
+ {
+  "namespace": "",
+  "key": "19E66CC84DBF9CC89AC1D4A98B2C1686",
+  "source": "fuck you",
+  "asset": "main/mainPlayer.uexp"
+ },
+ {
+  "namespace": "",
+  "key": "7763080141404016E3A5E4A301C7A8CE",
+  "source": "Deprecated function: simulateDrop",
+  "asset": "main/mainPlayer.uexp"
+ },
+ {
+  "namespace": "",
+  "key": "106B5BB343A86805D155DFB8B18D0BCD",
+  "source": "Deprecated function: hotkeyAction",
+  "asset": "main/mainPlayer.uexp"
+ },
+ {
+  "namespace": "",
+  "key": "32D7A1AD4A471D88766315AA722E9079",
+  "source": "qweqwe",
+  "asset": "main/mainPlayer.uexp"
+ },
+ {
+  "namespace": "",
+  "key": "6D88C63B4BDF4D8F125C8FA8BB56595F",
+  "source": "Flashlight battery empty",
+  "asset": "main/mainPlayer.uexp"
+ },
+ {
+  "namespace": "",
+  "key": "62FF5A87413034628A8369888D49AEF1",
+  "source": "Deprecated function: PutObjectInventory2",
+  "asset": "main/mainPlayer.uexp"
+ },
+ {
+  "namespace": "",
+  "key": "135AFE5E40C7F4951527429F6B4A380B",
+  "source": "Deprecated function: addEquip",
+  "asset": "main/mainPlayer.uexp"
+ },
+ {
+  "namespace": "",
+  "key": "347A20474B64C6240CBF5B80C6E48B89",
+  "source": "Deprecated function: updateHold",
+  "asset": "main/mainPlayer.uexp"
+ },
+ {
+  "namespace": "",
+  "key": "617830E648EC77714A26F392F5D68588",
+  "source": "Deprecated function: checkEquip",
+  "asset": "main/mainPlayer.uexp"
+ },
+ {
+  "namespace": "",
+  "key": "83BF03FB47E24E71EC46799E30B6CD47",
+  "source": "error",
+  "asset": "main/mainPlayer.uexp"
+ },
+ {
+  "namespace": "",
+  "key": "6BB0B28F4C935E45EFCDD78C4778BD66",
+  "source": "Cannot drop this item",
+  "asset": "main/mainPlayer.uexp"
+ },
+ {
+  "namespace": "",
+  "key": "23F1446F4DB19FF8EFB9F9BD4517D2DB",
+  "source": "Player",
+  "asset": "main/mainPlayer.uexp"
+ },
+ {
+  "namespace": "",
+  "key": "85B7BB28432950E16E5C86BCE0421881",
+  "source": "Failed to delete the file:{file}",
+  "asset": "main/save_container.uexp"
+ },
+ {
+  "namespace": "",
+  "key": "426E6E6B49D0B6CC966BA0827771EE9A",
+  "source": "save result: {res}\r\nfolder path: {path}\r\nslot name: {name}",
+  "asset": "main/saveSlot.uexp"
+ },
+ {
+  "namespace": "",
+  "key": "10628A50428782CBA5638F908AC08EA5",
+  "source": "Cannot save as backup: function is being retired (wip)",
+  "asset": "main/saveSlot.uexp"
+ },
+ {
+  "namespace": "",
+  "key": "7BF111E04E45E85F8788DD8E79268D13",
+  "source": "screenshot dreturn:\r\n{name}\r\n{path}\r\n{errorcode}\r\n{errormsg}",
+  "asset": "main/saveSlot.uexp"
+ },
+ {
+  "namespace": "",
+  "key": "27BD2B9943975EB313CC4286E26E6A45",
+  "source": "The cleaner object already exists:\r\nKey: {a}\r\nClass: {b}",
+  "asset": "main/saveSlot.uexp"
+ },
+ {
+  "namespace": "",
+  "key": "CD3B1ED041717560337FF79ACE79016F",
+  "source": "Failure: player not found",
+  "asset": "main/saveSlot.uexp"
+ },
+ {
+  "namespace": "",
+  "key": "C85C9C814875091D6D9E048EED18BEF0",
+  "source": "error player not found",
+  "asset": "main/saveSlot.uexp"
+ },
+ {
+  "namespace": "",
+  "key": "101B30284E6EACB22494F99FBD2D5E46",
+  "source": "Halloween 26 complete",
+  "asset": "main/datatables/list_achievements.uexp"
+ },
+ {
+  "namespace": "",
+  "key": "31A17E59402CE313A1F450AA57D10380",
+  "source": "Complete the 2026 halloween event.",
+  "asset": "main/datatables/list_achievements.uexp"
+ },
+ {
+  "namespace": "",
+  "key": "F10DFCF344DA8B606804858E4E8E84DA",
+  "source": "Defeat Superr Bingus",
+  "asset": "main/datatables/list_achievements.uexp"
+ },
+ {
+  "namespace": "",
+  "key": "1DBE30F14D09D98DFD4CD39F35EA6FB7",
+  "source": "Defeat Super Nosefin",
+  "asset": "main/datatables/list_achievements.uexp"
+ },
+ {
+  "namespace": "",
+  "key": "9A257DAC404C4EF6CDB286ADD6CD6D8A",
+  "source": "Offhand",
+  "asset": "main/datatables/list_keybinds.uexp"
+ },
+ {
+  "namespace": "",
+  "key": "D70CA32D480CD2E82F02AA9E6E7EA7A3",
+  "source": "Hightlight nearby items",
+  "asset": "main/datatables/list_keybinds.uexp"
+ },
+ {
+  "namespace": "",
+  "key": "1BF207D14F9004C98317A78ACEA5ECBB",
+  "source": "Supply box",
+  "asset": "main/datatables/list_props.uexp"
+ },
+ {
+  "namespace": "",
+  "key": "1A5E947C42994357F3291488B6D14A96",
+  "source": "Suitcase",
+  "asset": "main/datatables/list_props.uexp"
+ },
+ {
+  "namespace": "",
+  "key": "7DE30FDB45D138C2E48F618AA10E9036",
+  "source": "File cabinets",
+  "asset": "main/datatables/list_props.uexp"
+ },
+ {
+  "namespace": "",
+  "key": "A3AB85324720B6A212C946959C6CE4E0",
+  "source": "Wooden desk",
+  "asset": "main/datatables/list_props.uexp"
+ },
+ {
+  "namespace": "",
+  "key": "37FA5498416C258467893CB83CD56E1A",
+  "source": "Rotting old cursed drawer",
+  "asset": "main/datatables/list_props.uexp"
+ },
+ {
+  "namespace": "",
+  "key": "0334EEE14CDD136D42C6268DB9BBFBE2",
+  "source": "Old barrel",
+  "asset": "main/datatables/list_props.uexp"
+ },
+ {
+  "namespace": "",
+  "key": "A41D65324B587BC787F8D3898EEE281A",
+  "source": "Old barrel",
+  "asset": "main/datatables/list_props.uexp"
+ },
+ {
+  "namespace": "",
+  "key": "2A684FBB4677DF3BA9C0469813EA8407",
+  "source": "Old barrel",
+  "asset": "main/datatables/list_props.uexp"
+ },
+ {
+  "namespace": "",
+  "key": "0514590D4EC06D55754A549D2F3393DD",
+  "source": "Gift box",
+  "asset": "main/datatables/list_props.uexp"
+ },
+ {
+  "namespace": "",
+  "key": "7A8152424639053D3128FA8B8C8C5B50",
+  "source": "Jumper cable (red)",
+  "asset": "main/datatables/list_props.uexp"
+ },
+ {
+  "namespace": "",
+  "key": "5EF387B44F7A15D3F054D38B1974ACB7",
+  "source": "Jumper cable (blue)",
+  "asset": "main/datatables/list_props.uexp"
+ },
+ {
+  "namespace": "",
+  "key": "85478C20409EFA0FBC44A1827674E909",
+  "source": "Data cable",
+  "asset": "main/datatables/list_props.uexp"
+ },
+ {
+  "namespace": "",
+  "key": "E173E57144B31AE9954A539EF6AFAFEA",
+  "source": "Genereal purpose cable]",
+  "asset": "main/datatables/list_props.uexp"
+ },
+ {
+  "namespace": "",
+  "key": "96154B4F4E3746AA5EDA62BC36DB75A2",
+  "source": "Gemstone ore (amethyst)",
+  "asset": "main/datatables/list_props.uexp"
+ },
+ {
+  "namespace": "",
+  "key": "623E57F84F5A07C6C007D0882959EBE9",
+  "source": "Gemstone ore (aquamarine)",
+  "asset": "main/datatables/list_props.uexp"
+ },
+ {
+  "namespace": "",
+  "key": "216308F94AA4004D8E243C92C1C6BA08",
+  "source": "Gemstone ore (diamond)",
+  "asset": "main/datatables/list_props.uexp"
+ },
+ {
+  "namespace": "",
+  "key": "81AE33EF449AC43CBCAD00876BAB7A6B",
+  "source": "Gemstone ore (emerald)",
+  "asset": "main/datatables/list_props.uexp"
+ },
+ {
+  "namespace": "",
+  "key": "3CA1DE754AA1819F933F70BD6BDD0B85",
+  "source": "Gemstone ore (onyx)",
+  "asset": "main/datatables/list_props.uexp"
+ },
+ {
+  "namespace": "",
+  "key": "4032955F471E3B907B0BF19E76F2A6FF",
+  "source": "Gemstone ore (ruby)",
+  "asset": "main/datatables/list_props.uexp"
+ },
+ {
+  "namespace": "",
+  "key": "5B3DA20943E6C2DD4E442F907C91527D",
+  "source": "Gemstone ore (sapphire)",
+  "asset": "main/datatables/list_props.uexp"
+ },
+ {
+  "namespace": "",
+  "key": "74FC43904BE0D87F60CBE7B767F622F9",
+  "source": "Gemstone ore (topaz)",
+  "asset": "main/datatables/list_props.uexp"
+ },
+ {
+  "namespace": "",
+  "key": "28CC405E4CE0F20F5CE792A490652F6D",
+  "source": "Raw gemstone (amethyst)",
+  "asset": "main/datatables/list_props.uexp"
+ },
+ {
+  "namespace": "",
+  "key": "CD4416AF4A61CA0E38BCEA8880653993",
+  "source": "Raw gemstone (aquamarine)",
+  "asset": "main/datatables/list_props.uexp"
+ },
+ {
+  "namespace": "",
+  "key": "7C400EE74314EE80E507CCA1427C8241",
+  "source": "Raw gemstone (diamond)",
+  "asset": "main/datatables/list_props.uexp"
+ },
+ {
+  "namespace": "",
+  "key": "3CF825E744A83E585D75EE922A2E521C",
+  "source": "Raw gemstone (emerald)",
+  "asset": "main/datatables/list_props.uexp"
+ },
+ {
+  "namespace": "",
+  "key": "39FB18A344CC75CDAFADA2B1A1D302AF",
+  "source": "Raw gemstone (onyx)",
+  "asset": "main/datatables/list_props.uexp"
+ },
+ {
+  "namespace": "",
+  "key": "F1AD1BA64BC833B7813355800382A499",
+  "source": "Raw gemstone (ruby)",
+  "asset": "main/datatables/list_props.uexp"
+ },
+ {
+  "namespace": "",
+  "key": "CF872B1043822A940535A5A9E1DD8A78",
+  "source": "Raw gemstone (sapphire)",
+  "asset": "main/datatables/list_props.uexp"
+ },
+ {
+  "namespace": "",
+  "key": "80DCB93B4893B4F173E47FBD6FE35728",
+  "source": "Raw gemstone (topaz)",
+  "asset": "main/datatables/list_props.uexp"
+ },
+ {
+  "namespace": "",
+  "key": "CAE5F067496DD870DFA2A9BB8B2B56F5",
+  "source": "Gemstone (amethyst)",
+  "asset": "main/datatables/list_props.uexp"
+ },
+ {
+  "namespace": "",
+  "key": "69942C7E4F28EDA9195B2098770EB73D",
+  "source": "Gemstone (aquamarine)",
+  "asset": "main/datatables/list_props.uexp"
+ },
+ {
+  "namespace": "",
+  "key": "62D8B6D64B32E9C833CCCDBE59FBBD5F",
+  "source": "Gemstone (diamond)",
+  "asset": "main/datatables/list_props.uexp"
+ },
+ {
+  "namespace": "",
+  "key": "B7FFD46C48E3237E377DA4B39103D091",
+  "source": "Gemstone (emerald)",
+  "asset": "main/datatables/list_props.uexp"
+ },
+ {
+  "namespace": "",
+  "key": "AF0AB3E149498092925DD9A0711147CC",
+  "source": "Gemstone (onyx)",
+  "asset": "main/datatables/list_props.uexp"
+ },
+ {
+  "namespace": "",
+  "key": "51414A7948ED0EAE46CF31A35C03E343",
+  "source": "Gemstone (ruby)",
+  "asset": "main/datatables/list_props.uexp"
+ },
+ {
+  "namespace": "",
+  "key": "B71B31F14F4D0F29E598DF800178DF76",
+  "source": "Gemstone (sapphire)",
+  "asset": "main/datatables/list_props.uexp"
+ },
+ {
+  "namespace": "",
+  "key": "CB327D124F5411FABDC98C904B2561F6",
+  "source": "Gemstone (topaz)",
+  "asset": "main/datatables/list_props.uexp"
+ },
+ {
+  "namespace": "",
+  "key": "90E8A3364EA9D86B7834C5B53FADC57C",
+  "source": "Garden gloves (Tier 1)",
+  "asset": "main/datatables/list_props.uexp"
+ },
+ {
+  "namespace": "",
+  "key": "667E7475441458A7C6F910840BCEA0FD",
+  "source": "Garden gloves (Tier 2)",
+  "asset": "main/datatables/list_props.uexp"
+ },
+ {
+  "namespace": "",
+  "key": "57FC2BCE45BC5E2FB1C5A3B487DF59F5",
+  "source": "Garden gloves (Tier 3)",
+  "asset": "main/datatables/list_props.uexp"
+ },
+ {
+  "namespace": "",
+  "key": "86891B4F4EDD093DA69D60A6DF6CAA30",
+  "source": "Plant medicine (anti-fungal)",
+  "asset": "main/datatables/list_props.uexp"
+ },
+ {
+  "namespace": "",
+  "key": "008EA5B1468C7E127B62B9BA11D89F5E",
+  "source": "Plant medicine (anti-bacterial)",
+  "asset": "main/datatables/list_props.uexp"
+ },
+ {
+  "namespace": "",
+  "key": "BCF47C2F4205F6A7BF50F18BD93453A6",
+  "source": "Plant medicine (anti-viral)",
+  "asset": "main/datatables/list_props.uexp"
+ },
+ {
+  "namespace": "",
+  "key": "92FBD1F2409DF5F096D9948D6C74EEC8",
+  "source": "Plant medicine (anti-parasitic)",
+  "asset": "main/datatables/list_props.uexp"
+ },
+ {
+  "namespace": "",
+  "key": "54CD12924028489AE6F87B8F4FA80E6B",
+  "source": "Halloween lights",
+  "asset": "main/datatables/list_props.uexp"
+ },
+ {
+  "namespace": "",
+  "key": "30D75C4A47F442E77A7C7B8A198EBBEF",
+  "source": "A coil of halloween lights. LMB on the surface to attach the lights, RMB to confirm",
+  "asset": "main/datatables/list_props.uexp"
+ },
+ {
+  "namespace": "",
+  "key": "CB4FFFDE4C0E531484E430ADEEC0D0E9",
+  "source": "Fanny pack (large)",
+  "asset": "main/datatables/list_props.uexp"
+ },
+ {
+  "namespace": "",
+  "key": "7BCE235446604BE1FCAF2EAEE4603C0D",
+  "source": "Carve-able pumpkin",
+  "asset": "main/datatables/list_props.uexp"
+ },
+ {
+  "namespace": "",
+  "key": "1E086D2B439904E3E16F678E01CFA40C",
+  "source": "Used with the pumpkin carver to carve the pumpkin",
+  "asset": "main/datatables/list_props.uexp"
+ },
+ {
+  "namespace": "",
+  "key": "A4F0E1424FFD1E0D2868F188CCEFAC21",
+  "source": "Pumpkin carver",
+  "asset": "main/datatables/list_props.uexp"
+ },
+ {
+  "namespace": "",
+  "key": "8074EB9E4CC6EB326924969EAC625E82",
+  "source": "LMB - carve\r\nRMB - shave\r\nAlt + mouse wheel - change brush size",
+  "asset": "main/datatables/list_props.uexp"
+ },
+ {
+  "namespace": "",
+  "key": "DBA636654BA5374C8998C88D0D389891",
+  "source": "Big spider prop",
+  "asset": "main/datatables/list_props.uexp"
+ },
+ {
+  "namespace": "",
+  "key": "7DC8246B431C52AA3AF1108B74BC905E",
+  "source": "Plastic gravestone",
+  "asset": "main/datatables/list_props.uexp"
+ },
+ {
+  "namespace": "",
+  "key": "F0E45E894FA054451D82B196F5992E26",
+  "source": "Plastic gravestone",
+  "asset": "main/datatables/list_props.uexp"
+ },
+ {
+  "namespace": "",
+  "key": "9CA792E9431D1152B97BB1B109F5C3F8",
+  "source": "Plastic spiider",
+  "asset": "main/datatables/list_props.uexp"
+ },
+ {
+  "namespace": "",
+  "key": "46E39BA743A0B8F9BE4C43B23D374607",
+  "source": "Plastic wraith",
+  "asset": "main/datatables/list_props.uexp"
+ },
+ {
+  "namespace": "",
+  "key": "7C37BEB04AF499710A702DBAC67AD27D",
+  "source": "Glowing plastic pumpkin",
+  "asset": "main/datatables/list_props.uexp"
+ },
+ {
+  "namespace": "",
+  "key": "4E0D3FAB42DB32466AFF7D946703909B",
+  "source": "Glowing plastic ghost",
+  "asset": "main/datatables/list_props.uexp"
+ },
+ {
+  "namespace": "",
+  "key": "CEA99EB142353F915FF7B8BE0991DA40",
+  "source": "Glowing plastic ghost on a stick",
+  "asset": "main/datatables/list_props.uexp"
+ },
+ {
+  "namespace": "",
+  "key": "46D85B2C4D42BACA482D2882EEA2BC23",
+  "source": "Spooky cat decoration",
+  "asset": "main/datatables/list_props.uexp"
+ },
+ {
+  "namespace": "",
+  "key": "EA6D0E234AFE53122491EBA6DC9D9405",
+  "source": "Bat light",
+  "asset": "main/datatables/list_props.uexp"
+ },
+ {
+  "namespace": "",
+  "key": "179513494595E414BB557F997D241D7B",
+  "source": "Nosefin head",
+  "asset": "main/datatables/list_props.uexp"
+ },
+ {
+  "namespace": "",
+  "key": "52AD3E9247060F1EDA577A8C902D0872",
+  "source": "Nosefin globe",
+  "asset": "main/datatables/list_props.uexp"
+ },
+ {
+  "namespace": "",
+  "key": "4947E1844D97AF3CAFAB4B883B4A37A6",
+  "source": "Halloween",
+  "asset": "main/datatables/list_store.uexp"
+ },
+ {
+  "namespace": "",
+  "key": "7C7329FE4E6DE0ED6519BEAD84089615",
+  "source": "Return all UProperties",
+  "asset": "main/datatables/list_tools.uexp"
+ },
+ {
+  "namespace": "",
+  "key": "92D6371B44584C92B032F5AA47B52D1F",
+  "source": "Return all available UProperties",
+  "asset": "main/datatables/list_tools.uexp"
+ },
+ {
+  "namespace": "",
+  "key": "2DB265684F0E65D5B8D5A1A70AF49954",
+  "source": "Read UProperty value",
+  "asset": "main/datatables/list_tools.uexp"
+ },
+ {
+  "namespace": "",
+  "key": "BAA07107478DE3B86C7B9B94756AD3C6",
+  "source": "Set UProperty value",
+  "asset": "main/datatables/list_tools.uexp"
+ },
+ {
+  "namespace": "",
+  "key": "39DAD1E9482A7468D8BCE685AFB8204F",
+  "source": "Plant disease",
+  "asset": "main/datatables/list_tools.uexp"
+ },
+ {
+  "namespace": "",
+  "key": "1273150C403611EFC0DE9B95D34E13FF",
+  "source": "Gives the plant a disease\r\n0 - mildew\r\n1 - rust\r\n2 - anthracnose\r\n3 - blight\r\n4 - rot\r\n5 - mosaic\r\n6 - wilt\r\n7 - nematodes",
+  "asset": "main/datatables/list_tools.uexp"
+ },
+ {
+  "namespace": "",
+  "key": "8FB6D7FC4D1DFC24A1076DB6030D1CDE",
+  "source": "concrete",
+  "asset": "main/enums/enum_chipPileType.uexp"
+ },
+ {
+  "namespace": "",
+  "key": "E99D3DDE4C6E26C5BC45938B600A1905",
+  "source": "grass",
+  "asset": "main/enums/enum_chipPileType.uexp"
+ },
+ {
+  "namespace": "",
+  "key": "CAD150F44BE64BEBDFA78D87D099C147",
+  "source": "fabric",
+  "asset": "main/enums/enum_chipPileType.uexp"
+ },
+ {
+  "namespace": "",
+  "key": "AF5AB8144A6C3FB938643EA8477D66D7",
+  "source": "halloween26",
+  "asset": "main/enums/enum_gamemode.uexp"
+ },
+ {
+  "namespace": "",
+  "key": "822617AF479B7C7567506FB7F136A94D",
+  "source": "Anthracnose (fungal)",
+  "asset": "main/enums/enum_plantDisease.uexp"
+ },
+ {
+  "namespace": "",
+  "key": "82024C0E40D00B4EE866439929E9DEBF",
+  "source": "Nematodes (parasitic)",
+  "asset": "main/enums/enum_plantDisease.uexp"
+ },
+ {
+  "namespace": "",
+  "key": "8512933D4DBE8FA9E395B9A5E2CDE8A4",
+  "source": "Spotted Wilt (viral)",
+  "asset": "main/enums/enum_plantDisease.uexp"
+ },
+ {
+  "namespace": "",
+  "key": "CE0CB3FF44BF00F5ED665D9712845F6E",
+  "source": "Mosaic (viral)",
+  "asset": "main/enums/enum_plantDisease.uexp"
+ },
+ {
+  "namespace": "",
+  "key": "150014D446D8AE6993AF81B38A143567",
+  "source": "Blight (bacterial)",
+  "asset": "main/enums/enum_plantDisease.uexp"
+ },
+ {
+  "namespace": "",
+  "key": "855717C244372702321C74AF030A0B86",
+  "source": "Rot (bacterial)",
+  "asset": "main/enums/enum_plantDisease.uexp"
+ },
+ {
+  "namespace": "",
+  "key": "7F1F02554A0D82B389CE79A711BDBD7A",
+  "source": "Rust (fungal)",
+  "asset": "main/enums/enum_plantDisease.uexp"
+ },
+ {
+  "namespace": "",
+  "key": "5B54FAB54847AC9EB0F69B80042134A0",
+  "source": "Mildew (fungal)",
+  "asset": "main/enums/enum_plantDisease.uexp"
+ },
+ {
+  "namespace": "",
+  "key": "360AC9C7492E9A2533B3F2B5B41B45EE",
+  "source": "none",
+  "asset": "main/enums/enum_plantDisease.uexp"
+ },
+ {
+  "namespace": "",
+  "key": "F81F63684B5A6DF1E61690A71897CC0A",
+  "source": "_",
+  "asset": "main/enums/enum_plantDisease.uexp"
+ },
+ {
+  "namespace": "",
+  "key": "2999391E489A9044F3382C9C620C3AA2",
+  "source": "custom",
+  "asset": "main/enums/enum_spoilageDurationType.uexp"
+ },
+ {
+  "namespace": "",
+  "key": "3CFB48574AD85984E8AD7A9EBC2F0583",
+  "source": "raw_30mins",
+  "asset": "main/enums/enum_spoilageDurationType.uexp"
+ },
+ {
+  "namespace": "",
+  "key": "CBEA06AF4B2D98418E1A08B1FEF933D1",
+  "source": "wet_60mins",
+  "asset": "main/enums/enum_spoilageDurationType.uexp"
+ },
+ {
+  "namespace": "",
+  "key": "97DA9C3B4EA4ED8E550802B36E544751",
+  "source": "default_90mins",
+  "asset": "main/enums/enum_spoilageDurationType.uexp"
+ },
+ {
+  "namespace": "",
+  "key": "3F908D2442CDC9733E766EB8D452B93C",
+  "source": "dry_120mins",
+  "asset": "main/enums/enum_spoilageDurationType.uexp"
+ },
+ {
+  "namespace": "",
+  "key": "D4E5B12B44868878043CFC915FBA60D1",
+  "source": "dehydrated_240mins",
+  "asset": "main/enums/enum_spoilageDurationType.uexp"
+ },
+ {
+  "namespace": "",
+  "key": "B7D8A29C49AA93DEF03BD4BEB17FD97B",
+  "source": "deez nut",
+  "asset": "main/structs/struct_email.uexp"
+ },
+ {
+  "namespace": "",
+  "key": "B05FA406493594B3EE02FABF957D3BFF",
+  "source": "friend error",
+  "asset": "maps/halloween26.uexp"
+ },
+ {
+  "namespace": "",
+  "key": "9C0CE8FF459CCB216AE4FFAB0F25CD6B",
+  "source": "Dark evil spooky forest",
+  "asset": "maps/halloween26.uexp"
+ },
+ {
+  "namespace": "",
+  "key": "90770A4A463561D0EDF05DB3734C7616",
+  "source": "Hold Spacebar to skip",
+  "asset": "maps/halloween26.uexp"
+ },
+ {
+  "namespace": "",
+  "key": "04C115FF4D7DCAC6EDFC508EDDB375A3",
+  "source": "in case you lose the original clue\r\n\r\nalso - to use the clue: put it in your hotbar, select it, and use it on the friend NPC (LMB with a clue on a friend NPC)",
+  "asset": "maps/halloween26.uexp"
+ },
+ {
+  "namespace": "",
+  "key": "A9DC956341FDACE84C7BFB978336D6F9",
+  "source": "the enemy!",
+  "asset": "maps/halloween26.uexp"
+ },
+ {
+  "namespace": "",
+  "key": "45F2110144746D4C7C601E8847B8ABEA",
+  "source": "gay",
+  "asset": "maps/halloween26.uexp"
+ },
+ {
+  "namespace": "",
+  "key": "542E7F2C4011B8F9DE74AFADB164E92D",
+  "source": "Outfit get",
+  "asset": "maps/halloween26.uexp"
+ },
+ {
+  "namespace": "",
+  "key": "EFE8F2124051E2C77E041DA00CF4483F",
+  "source": "I do not want to go there yet",
+  "asset": "maps/halloween26.uexp"
+ },
+ {
+  "namespace": "",
+  "key": "DEAD992040C79D0ED71BDA9BDB6A141B",
+  "source": "graveyard",
+  "asset": "maps/halloween26_farm.uexp"
+ },
+ {
+  "namespace": "",
+  "key": "0D7A7B6B43EAB55A50CD92B2C586C1B9",
+  "source": "holes in the map smh",
+  "asset": "maps/halloween26_farm.uexp"
+ },
+ {
+  "namespace": "",
+  "key": "FBB28421498C86AC2038C8935E15E292",
+  "source": "get oout",
+  "asset": "maps/halloween26_farm.uexp"
+ },
+ {
+  "namespace": "",
+  "key": "FA1712DC48EE89230078F48C71F558D4",
+  "source": "Reset hook and stuff",
+  "asset": "maps/halloween26_farm.uexp"
+ },
+ {
+  "namespace": "",
+  "key": "D3EC2E4341C898C814D2C9986F172948",
+  "source": "No, go back",
+  "asset": "maps/halloween26_farm.uexp"
+ },
+ {
+  "namespace": "",
+  "key": "8E890E354738514B3530119CCD200A12",
+  "source": "MURDERFARM",
+  "asset": "maps/halloween26_forest.uexp"
+ },
+ {
+  "namespace": "",
+  "key": "BDAB8A414C5B1B41014B66A33E4BD33E",
+  "source": "Spookville neighborhood",
+  "asset": "maps/halloween26_forest.uexp"
+ },
+ {
+  "namespace": "",
+  "key": "A98CB5664B8E221538970C9A33C6CC7F",
+  "source": "the secret\r\nwithin the gravestones\r\nfour of them\r\nand the secret shall be revealed",
+  "asset": "maps/halloween26_forest.uexp"
+ },
+ {
+  "namespace": "",
+  "key": "A6CC91BF432F7D9B4CFBD1858C5C616D",
+  "source": "who the fuck needs the invisible walls lol",
+  "asset": "maps/halloween26_forest.uexp"
+ },
+ {
+  "namespace": "",
+  "key": "442EE8844C24281ABDFF33A59729D4D0",
+  "source": "We are the Erielings please feed us",
+  "asset": "maps/halloween26_forest.uexp"
+ },
+ {
+  "namespace": "",
+  "key": "9309C6CE4E313465604D5499D5E9138B",
+  "source": "Back",
+  "asset": "maps/sb_area0.uexp"
+ },
+ {
+  "namespace": "",
+  "key": "407BAB07452477B0258C2594A3649FCE",
+  "source": "Area 0",
+  "asset": "maps/sb_area0.uexp"
+ },
+ {
+  "namespace": "",
+  "key": "FD0A6F9C42F94C6953DF56A3B74E658D",
+  "source": "Area 2",
+  "asset": "maps/sb_area1.uexp"
+ },
+ {
+  "namespace": "",
+  "key": "9AB477624BC904DF347ECAA62A55329A",
+  "source": "Back",
+  "asset": "maps/sb_area1.uexp"
+ },
+ {
+  "namespace": "",
+  "key": "ABAF71E24916888A2C07BFA65D33E934",
+  "source": "Area 1",
+  "asset": "maps/sb_area1.uexp"
+ },
+ {
+  "namespace": "",
+  "key": "2D1672D041FA7E3DD1F203A443936F06",
+  "source": "Back area 1",
+  "asset": "maps/sb_area2.uexp"
+ },
+ {
+  "namespace": "",
+  "key": "C6C0345C455B9CF0DFDDEBB0BFE9A7A7",
+  "source": "Area 2",
+  "asset": "maps/sb_area2.uexp"
+ },
+ {
+  "namespace": "",
+  "key": "535A74FF41AB23A67EC1FD8692DED3BE",
+  "source": "Area 1",
+  "asset": "maps/sb_areaTest.uexp"
+ },
+ {
+  "namespace": "",
+  "key": "6C1A19B3489AB6DCBC31D69743602A84",
+  "source": "Area 0",
+  "asset": "maps/sb_areaTest.uexp"
+ },
+ {
+  "namespace": "",
+  "key": "B6968F13418B3A7F1C91B68107D93D51",
+  "source": "All the necessary controls are displayed in the inventory behind the big \"HELP\" button in the top left corner of the scrreen.",
+  "asset": "maps/tutorial010.uexp"
+ },
+ {
+  "namespace": "",
+  "key": "9801CED54DC7974C52A783B52869F994",
+  "source": "SUPERSHIT IMPORTANT",
+  "asset": "maps/tutorial010.uexp"
+ },
+ {
+  "namespace": "",
+  "key": "2DD9950645069F05C301A29D149B9827",
+  "source": "To change the battery in the flashlight:\r\n- Unequip the flashlight (drag and drop it from the equipment slot)\r\n- DOUBLE LEFT CLICK on the flashlight to take the battery out\r\n- To put the battery back - hold the battery, hold ALT and then drop the battery ON the flashlight",
+  "asset": "maps/tutorial010.uexp"
+ },
+ {
+  "namespace": "",
+  "key": "9CD3D51D40B14AEF7DDE4F9B4006DBB6",
+  "source": "SUPERSHIT IMPORTANT 2",
+  "asset": "maps/tutorial010.uexp"
+ },
+ {
+  "namespace": "",
+  "key": "82A4EB98465C2F6BC452449FD7680AA3",
+  "source": "If you want to play the main game, you must keep this in mind: the main game is SEVERELY untested and unfinished due to time constraints, to the point you will probably need a completely new save on the next version. Play at your own risk.",
+  "asset": "maps/tutorial010.uexp"
+ },
+ {
+  "namespace": "",
+  "key": "6DA20D9742E022AA44B3BEBA61CB9672",
+  "source": "yo. due to extreme time constraints i didnt have enough time to update the tutorial, if its your first time playing the game - you HAVE to complete it in the previous version to learn how to play and what this game is.",
+  "asset": "maps/tutorial010.uexp"
+ },
+ {
+  "namespace": "",
+  "key": "6A2A488D41BFB362625A67A6328FA6B5",
+  "source": "If youre familiar enough - this tutorial will ONLY tell you about the new inventory, so you can at least play the new 2026 Halloween event.",
+  "asset": "maps/tutorial010.uexp"
+ },
+ {
+  "namespace": "",
+  "key": "0C665FD04A576384B17EFC96F8E8B1EE",
+  "source": "Use the other icon to get the info.",
+  "asset": "maps/tutorial010.uexp"
+ },
+ {
+  "namespace": "",
+  "key": "53C32A524137D20583E762A4EF334E38",
+  "source": "READ!\r\nPress T to open inventory\r\nLook at the item, press G to collect it\r\nContainers inside containers might be GLITCHY!",
+  "asset": "maps/untitled_222.uexp"
+ },
+ {
+  "namespace": "",
+  "key": "469637D24634EC7B94DD7098CDE7857B",
+  "source": "Leave the area",
+  "asset": "objects/area_transition.uexp"
+ },
+ {
+  "namespace": "",
+  "key": "E3B43580468C6729748D6FACCD0A9EFF",
+  "source": "Enter the area: \"{a}\"",
+  "asset": "objects/area_transition.uexp"
+ },
+ {
+  "namespace": "",
+  "key": "BEA89B874BEB0AD27F67FA84EA33481F",
+  "source": "unnamed",
+  "asset": "objects/area_transition.uexp"
+ },
+ {
+  "namespace": "",
+  "key": "579904F143A67A5589447EB2C1C06B33",
+  "source": "ATV",
+  "asset": "objects/ATV.uexp"
+ },
+ {
+  "namespace": "",
+  "key": "29ED86D54A52332F7860E4BA1E81E60D",
+  "source": "You have completed the task for today, good job Dr. Kel\r\nThe reward will be transferred to you at the end of the day.",
+  "asset": "objects/droneSellLocation.uexp"
+ },
+ {
+  "namespace": "",
+  "key": "91ED7FBC444F71433090F4A6161FF488",
+  "source": "big reel {a}",
+  "asset": "objects/droneSellLocation.uexp"
+ },
+ {
+  "namespace": "",
+  "key": "6EFAB4734C74941932FDC097D5BD461B",
+  "source": "small reel {a}",
+  "asset": "objects/droneSellLocation.uexp"
+ },
+ {
+  "namespace": "",
+  "key": "0437D3714843B42DBDD43F9F3FF20BAC",
+  "source": "invalid disease",
+  "asset": "objects/growingPlant.uexp"
+ },
+ {
+  "namespace": "",
+  "key": "74877593444DBDF08E351E956C1CED7A",
+  "source": "\r\nHealth: {health}%\r\nGrowth: {grow}%\r\nWater: {water}%\r\nDryness: {dry}%\r\nSun: {sun}%\r\nFertilizer: {fert}\r\nCramp: {currentCramp}/{maxCramp}\r\nDisease: {disease}",
+  "asset": "objects/growingPlant.uexp"
+ },
+ {
+  "namespace": "",
+  "key": "BD7093944E43C79B60872EBB3457F2A9",
+  "source": "\r\nHealth: {health}%\r\nGrowth: {grow}%\r\nWater: {water}%\r\nDryness: {dry}%\r\nSun: {sun}%\r\nFertilizer: {fert}",
+  "asset": "objects/growingPlant.uexp"
+ },
+ {
+  "namespace": "",
+  "key": "1C454AB44BBFDECE700E528FED43C3C0",
+  "source": "\r\nGrowth: {grow}%\r\nFertilizer: {fert}",
+  "asset": "objects/growingPlant.uexp"
+ },
+ {
+  "namespace": "",
+  "key": "DFE87ECC490864C693837ABEC704A3BD",
+  "source": "Input pin",
+  "asset": "objects/prop_cablecomponent.uexp"
+ },
+ {
+  "namespace": "",
+  "key": "D4161AE741AED8D601A371AF10EB4084",
+  "source": "Output pin",
+  "asset": "objects/prop_cablecomponent.uexp"
+ },
+ {
+  "namespace": "",
+  "key": "7754B7654085E49597510BBBF864B015",
+  "source": "Pin",
+  "asset": "objects/prop_cablecomponent.uexp"
+ },
+ {
+  "namespace": "",
+  "key": "4CEF9B2E46D147FDF5554F9BD4EBC6D2",
+  "source": "...{x} more entries",
+  "asset": "objects/prop_container.uexp"
+ },
+ {
+  "namespace": "",
+  "key": "225F58754258483CF23DA7A071F48BF9",
+  "source": "Cannot equip",
+  "asset": "objects/prop_equipment.uexp"
+ },
+ {
+  "namespace": "",
+  "key": "1B6CF92B42507CDC3A8D1FBA4F88C3C4",
+  "source": "No battery!",
+  "asset": "objects/prop_equipment_flashlight.uexp"
+ },
+ {
+  "namespace": "",
+  "key": "C9FFACE749BEC7EF877ED2858896B943",
+  "source": "{a}%",
+  "asset": "objects/prop_equipment_flashlight.uexp"
+ },
+ {
+  "namespace": "",
+  "key": "7B94F6D64620D273AAA382917AF882C8",
+  "source": "pass",
+  "asset": "objects/prop_equipment_flashlight.uexp"
+ },
+ {
+  "namespace": "",
+  "key": "7CE5F60842A1D7439AF6448EB661C276",
+  "source": "Put the battery in  the offhand to insert the battery",
+  "asset": "objects/prop_equipment_flashlight.uexp"
+ },
+ {
+  "namespace": "",
+  "key": "F489700D41ED3AE6CAC6228FA456976A",
+  "source": "fail",
+  "asset": "objects/prop_funGun_digitizer.uexp"
+ },
+ {
+  "namespace": "",
+  "key": "31616FC94C199C4DB0DD78AE2DE8C613",
+  "source": "fail",
+  "asset": "objects/prop_funGun_digitizer.uexp"
+ },
+ {
+  "namespace": "",
+  "key": "1E34DD0F4258A7B37DFD238746D06788",
+  "source": "Actor digitized at: {a}",
+  "asset": "objects/prop_funGun_saveGlobal.uexp"
+ },
+ {
+  "namespace": "",
+  "key": "1957AE554B0624F019A7638733314095",
+  "source": "failed to digitize the file",
+  "asset": "objects/prop_funGun_saveGlobal.uexp"
+ },
+ {
+  "namespace": "",
+  "key": "C60B5DAD4DDC151975C8FAA1106285B7",
+  "source": "Deprecated function: extract",
+  "asset": "objects/prop_inventoryContainer_player.uexp"
+ },
+ {
+  "namespace": "",
+  "key": "EDB9721D4F077D5C313962BD8464CB50",
+  "source": "0",
+  "asset": "objects/prop_lightTester.uexp"
+ },
+ {
+  "namespace": "",
+  "key": "6F2076694E14F9C166F6ADB595C3A117",
+  "source": "Obsolete mailbox data detected, converting",
+  "asset": "objects/prop_mailbox.uexp"
+ },
+ {
+  "namespace": "",
+  "key": "92E79D464F641F534D680D8564DEB59A",
+  "source": "...{x} more entries",
+  "asset": "objects/prop_newInventoryTest.uexp"
+ },
+ {
+  "namespace": "",
+  "key": "4E348D9E49071CAF678E4E9020E06719",
+  "source": "Empty",
+  "asset": "objects/prop_plantMedicine.uexp"
+ },
+ {
+  "namespace": "",
+  "key": "6E941D6C46CA0F2E440BF5BD5D9A05C3",
+  "source": "Cannot use",
+  "asset": "objects/prop_signalSender.uexp"
+ },
+ {
+  "namespace": "",
+  "key": "836F38D84E892FC403C2B882AEC0E54A",
+  "source": "[No description]",
+  "asset": "objects/propProcessor.uexp"
+ },
+ {
+  "namespace": "",
+  "key": "2AA2906C4A2BDB189B7EE6A75BC4268D",
+  "source": "assignedFALSE",
+  "asset": "objects/pulley.uexp"
+ },
+ {
+  "namespace": "",
+  "key": "E0E3DB0F4F948D7173D871945ED50ACF",
+  "source": "L1: {l1}\r\nL2: {l2}",
+  "asset": "objects/pulley.uexp"
+ },
+ {
+  "namespace": "",
+  "key": "B8561DE541234089DD274796E7B1156D",
+  "source": "B1",
+  "asset": "objects/pulley.uexp"
+ },
+ {
+  "namespace": "",
+  "key": "8DA1660E4F123B3D5BB9109C68E968C2",
+  "source": "B2",
+  "asset": "objects/pulley.uexp"
+ },
+ {
+  "namespace": "",
+  "key": "8A9FD46944E122387F5E5CBAB637A608",
+  "source": "not a plant",
+  "asset": "objects/tool_plantDisease.uexp"
+ },
+ {
+  "namespace": "",
+  "key": "1E94BC424A9750CAE68ECEB11423A712",
+  "source": "fail disease: {a}",
+  "asset": "objects/tool_plantDisease.uexp"
+ },
+ {
+  "namespace": "",
+  "key": "5A6125464C2399F380C29EB08154DE4A",
+  "source": "Invalid object",
+  "asset": "objects/tool_setUproperty.uexp"
+ },
+ {
+  "namespace": "",
+  "key": "7DEC9818454827590A66C08AFC12231D",
+  "source": "Set UProperty \"{a}\":{b}",
+  "asset": "objects/tool_setUproperty.uexp"
+ },
+ {
+  "namespace": "",
+  "key": "8DB16F71442A61BA97CB7AB727C5AEC4",
+  "source": "Property does not exist",
+  "asset": "objects/tool_setUproperty.uexp"
+ },
+ {
+  "namespace": "",
+  "key": "F800705247CD710B93086EA65BCF0C82",
+  "source": "Cleaner object: no objects detected",
+  "asset": "objects/misc/baseCleaner.uexp"
+ },
+ {
+  "namespace": "",
+  "key": "541027544341A7DF0488C7A3B7D6DD6C",
+  "source": "Class: {objectClass}\r\nClass valid: {classValid}\r\nKey: {key}\r\nName: {name}\r\nByte amount: {byte}\r\nObject: {obj}\r\nIsvalid: {valid}",
+  "asset": "objects/misc/dupeError.uexp"
+ },
+ {
+  "namespace": "",
+  "key": "72C049014199D7090389E2B456669972",
+  "source": "Flashlight has a battery!",
+  "asset": "objects/misc/itemCombine_batteryInFlashlight.uexp"
+ },
+ {
+  "namespace": "",
+  "key": "A4EF6BE54B11549A5195C79A2B29D4A6",
+  "source": "disease error: not a plant",
+  "asset": "objects/misc/plantDisease.uexp"
+ },
+ {
+  "namespace": "",
+  "key": "2E0717A043E79CFF28D0A490302746EA",
+  "source": "KILL HIM",
+  "asset": "objects/npc/npc_zombie_scarecroww.uexp"
+ },
+ {
+  "namespace": "",
+  "key": "90E8E0FD4343C3D4F62221AC1219763C",
+  "source": "-",
+  "asset": "objects/tickers/ticker_playerFlashlight.uexp"
+ },
+ {
+  "namespace": "",
+  "key": "4C6109AC4A3496DD2A063F944AF29467",
+  "source": "{batt}%",
+  "asset": "objects/tickers/ticker_playerFlashlight.uexp"
+ },
+ {
+  "namespace": "",
+  "key": "6D8D22B6406655534B52AE9867100E88",
+  "source": "Flashlight color value error: default to White",
+  "asset": "objects/tickers/ticker_playerFlashlight.uexp"
+ },
+ {
+  "namespace": "",
+  "key": "F44CE26244634B046FA9259060F61CF2",
+  "source": "Use",
+  "asset": "objects/triggers/trigger_buttonBox.uexp"
+ },
+ {
+  "namespace": "",
+  "key": "0328915348F3854F3C99189FD0687F49",
+  "source": "Invalid actor and actor with the key does not exist:{a}",
+  "asset": "objects/triggers/triggerBase_.uexp"
+ },
+ {
+  "namespace": "",
+  "key": "C56789C84781FFA7E82C8CA39F8E3D2A",
+  "source": "Loaded zombie: {loaded}\r\nClass: {cl}",
+  "asset": "objects/triggers/tryToLoadZombieSpawner.uexp"
+ },
+ {
+  "namespace": "",
+  "key": "445C1E1A452FC8D65D54CE9CAD359FEF",
+  "source": "object exists",
+  "asset": "objects/triggers/tryToLoadZombieSpawner.uexp"
+ },
+ {
+  "namespace": "",
+  "key": "145DF45346B3C97E9B1A35B24F0C9181",
+  "source": "zombie fail",
+  "asset": "objects/triggers/tryToLoadZombieSpawner.uexp"
+ },
+ {
+  "namespace": "",
+  "key": "5FBA18644F0FB35A115FE3BC770D5798",
+  "source": "ufo is not on the ground",
+  "asset": "objects/ufos/ufo_calvine.uexp"
+ },
+ {
+  "namespace": "",
+  "key": "66698F9B4B16947B615C5DA99788F40B",
+  "source": "event is active",
+  "asset": "objects/ufos/ufo_calvine.uexp"
+ },
+ {
+  "namespace": "",
+  "key": "928FF67A484C6C9ACCBD2EB36179E299",
+  "source": "event is active",
+  "asset": "objects/ufos/ufo_knob_controller.uexp"
+ },
+ {
+  "namespace": "",
+  "key": "C3417E294FE8E4730321F7B6C628A447",
+  "source": "event is active",
+  "asset": "objects/ufos/ufo_UK_controller.uexp"
+ },
+ {
+  "namespace": "",
+  "key": "4B625AD74B7E1EB8794D1DAABFC4BC9A",
+  "source": "Equation",
+  "asset": "umg/ui_calculator.uexp"
+ },
+ {
+  "namespace": "",
+  "key": "423A6690448F0FD2E7F7BB80CE04E86C",
+  "source": "Answer",
+  "asset": "umg/ui_calculator.uexp"
+ },
+ {
+  "namespace": "",
+  "key": "7556B2AA40FB5D220658D09736710819",
+  "source": "must be non zero time",
+  "asset": "umg/UI_signalSender.uexp"
+ },
+ {
+  "namespace": "",
+  "key": "8700FB744730881CCEA19BB36233F00B",
+  "source": "cheat\r\ntransmit",
+  "asset": "umg/UI_signalSender.uexp"
+ },
+ {
+  "namespace": "",
+  "key": "789F448C4ED219CEFB166EAF746143AE",
+  "source": "zombie object not assigned",
+  "asset": "umg/ui_zombieEventUI.uexp"
+ },
+ {
+  "namespace": "",
+  "key": "4EC18B164B9AD9CADF54DEB0E8685B08",
+  "source": "+{a}",
+  "asset": "umg/ui_zombieEventUI.uexp"
+ },
+ {
+  "namespace": "",
+  "key": "1B50DECE44D90AC2A219AB8D7F1D8021",
+  "source": "+9999",
+  "asset": "umg/ui_zombieEventUI.uexp"
+ },
+ {
+  "namespace": "",
+  "key": "876CAE8142575B72556C35A09D979C17",
+  "source": "999999999",
+  "asset": "umg/ui_zombieEventUI.uexp"
+ },
+ {
+  "namespace": "",
+  "key": "80A322144AF56455E35D8C9468798017",
+  "source": "Points:",
+  "asset": "umg/ui_zombieEventUI.uexp"
+ },
+ {
+  "namespace": "",
+  "key": "3121BF10477C11E0564B0A9C3E6C926A",
+  "source": "{num} {dataType}",
+  "asset": "umg/components/uicomp_saveSlot.uexp"
+ },
+ {
+  "namespace": "",
+  "key": "88ED4848423BDFD7A0BAC78CEEA3D8A1",
+  "source": "{num} {dataType}",
+  "asset": "umg/components/uicomp_saveSlotFolder.uexp"
+ },
+ {
+  "namespace": "",
+  "key": "2ACC920242CCAE7B519C70A668FE9B92",
+  "source": "preset deleted",
+  "asset": "umg/components/uicomp_settingsPreset.uexp"
+ },
+ {
+  "namespace": "",
+  "key": "D6812C514BAC525533B1DD942546233E",
+  "source": "Combo x{a}",
+  "asset": "umg/components/uicomp_zombieEvent_comboText.uexp"
+ },
+ {
+  "namespace": "",
+  "key": "AC030E294171B158097CDBBDB7C1CDE5",
+  "source": "FAILURE",
+  "asset": "umg/components/uicomp_zombieEvent_comboText.uexp"
+ },
+ {
+  "namespace": "",
+  "key": "D52BE3BF411320627EEEBF9795A2FEB3",
+  "source": "Combo X99",
+  "asset": "umg/components/uicomp_zombieEvent_comboText.uexp"
+ },
+ {
+  "namespace": "",
+  "key": "C0F32F614D135B284920609662E29163",
+  "source": "Deleted:{obj}",
+  "asset": "umg/interfaces/ui_cheatMenu.uexp"
+ },
+ {
+  "namespace": "",
+  "key": "3C57EFCD409397C4300F81983F853041",
+  "source": "Random stuff, big lean on crobar prying and damage testing",
+  "asset": "umg/interfaces/ui_cheatMenu.uexp"
+ },
+ {
+  "namespace": "",
+  "key": "FC7A0FE64C01D87553B98B989044545A",
+  "source": "Bullshit test for engine features",
+  "asset": "umg/interfaces/ui_cheatMenu.uexp"
+ },
+ {
+  "namespace": "",
+  "key": "BE92ABB64F26CB1E66D7EABD724F8E8B",
+  "source": "Geometry plugin test, boolean experiments",
+  "asset": "umg/interfaces/ui_cheatMenu.uexp"
+ },
+ {
+  "namespace": "",
+  "key": "248B766D4515196C512592A04F9981B2",
+  "source": "More crowbar prying tests, ragdoll damage test",
+  "asset": "umg/interfaces/ui_cheatMenu.uexp"
+ },
+ {
+  "namespace": "",
+  "key": "BCBEF4714167F9AFC74D74B4DB180E53",
+  "source": "New inventory prototype",
+  "asset": "umg/interfaces/ui_cheatMenu.uexp"
+ },
+ {
+  "namespace": "",
+  "key": "A7C067A2433AD8CFE9780B84180BDFB2",
+  "source": "Signal sender tests, foliage destruction, dynamite",
+  "asset": "umg/interfaces/ui_cheatMenu.uexp"
+ },
+ {
+  "namespace": "",
+  "key": "223B20B54227035471B64ABFC7CE6379",
+  "source": "backroom",
+  "asset": "umg/interfaces/ui_cheatMenu.uexp"
+ },
+ {
+  "namespace": "",
+  "key": "DAD79B8349A92E24C0A969985033B8C1",
+  "source": "Container testing with the new inventory system",
+  "asset": "umg/interfaces/ui_cheatMenu.uexp"
+ },
+ {
+  "namespace": "",
+  "key": "EF5CA19F41908AC12D0E3FB4FF03FA6A",
+  "source": "A bunch of random tests, mainly the light level function testing, plant diseases, and sanity",
+  "asset": "umg/interfaces/ui_cheatMenu.uexp"
+ },
+ {
+  "namespace": "",
+  "key": "3E7543F84759BFBE3CB1BAA5C79D4165",
+  "source": "Halloween event testing",
+  "asset": "umg/interfaces/ui_cheatMenu.uexp"
+ },
+ {
+  "namespace": "",
+  "key": "670FCB5C417D61C71C7341B75FEE5917",
+  "source": "Gravity test",
+  "asset": "umg/interfaces/ui_cheatMenu.uexp"
+ },
+ {
+  "namespace": "",
+  "key": "1907838D415F595196F5B0B2AD4386F8",
+  "source": "2026 halloweenn map, starter map",
+  "asset": "umg/interfaces/ui_cheatMenu.uexp"
+ },
+ {
+  "namespace": "",
+  "key": "972790CD49238355DAC28799E312E324",
+  "source": "Boss fight test (broken)",
+  "asset": "umg/interfaces/ui_cheatMenu.uexp"
+ },
+ {
+  "namespace": "",
+  "key": "E5A682B640C15BA5DD338D92BE6BB3FA",
+  "source": "Boss fight test (broken)",
+  "asset": "umg/interfaces/ui_cheatMenu.uexp"
+ },
+ {
+  "namespace": "",
+  "key": "EC8D2B6946AA1B3A92E23FBDBC88321A",
+  "source": "C:{class}|Obj:{object}",
+  "asset": "umg/interfaces/ui_cheatMenu.uexp"
+ },
+ {
+  "namespace": "",
+  "key": "D9FBE741442584CC0FAF18A3BE341AC3",
+  "source": "no valid event objects",
+  "asset": "umg/interfaces/ui_cheatMenu.uexp"
+ },
+ {
+  "namespace": "",
+  "key": "591E5F9C4A36B2C941935A94F3B874FF",
+  "source": "ufo barbel",
+  "asset": "umg/interfaces/ui_cheatMenu.uexp"
+ },
+ {
+  "namespace": "",
+  "key": "60A6D8474739F0A9E7BA55A850C59E5B",
+  "source": "ufo box",
+  "asset": "umg/interfaces/ui_cheatMenu.uexp"
+ },
+ {
+  "namespace": "",
+  "key": "54BBE50F4C0E035CE52E62B048D69602",
+  "source": "ufo brazil",
+  "asset": "umg/interfaces/ui_cheatMenu.uexp"
+ },
+ {
+  "namespace": "",
+  "key": "035D5A9D4777DE632873EB81B4DC22ED",
+  "source": "ufo calvine",
+  "asset": "umg/interfaces/ui_cheatMenu.uexp"
+ },
+ {
+  "namespace": "",
+  "key": "32A913EC4835346A2EC7748FCFD32D92",
+  "source": "ufo concrete",
+  "asset": "umg/interfaces/ui_cheatMenu.uexp"
+ },
+ {
+  "namespace": "",
+  "key": "622F4C5B4A44D08B2AD8368CB447F5AF",
+  "source": "ufo french",
+  "asset": "umg/interfaces/ui_cheatMenu.uexp"
+ },
+ {
+  "namespace": "",
+  "key": "474A7B254D64F6BC4E7BDEBE6504E2E8",
+  "source": "ufo knob",
+  "asset": "umg/interfaces/ui_cheatMenu.uexp"
+ },
+ {
+  "namespace": "",
+  "key": "F8149EB048D7EC269A1C6095A5EC822B",
+  "source": "ufo uk",
+  "asset": "umg/interfaces/ui_cheatMenu.uexp"
+ },
+ {
+  "namespace": "",
+  "key": "20BF0438481E8D8FA771688F18C1BAED",
+  "source": "ufo box Special",
+  "asset": "umg/interfaces/ui_cheatMenu.uexp"
+ },
+ {
+  "namespace": "",
+  "key": "2EB0B4494D36AF63C3F70A8D0CF4BF53",
+  "source": "ufo calvine Special",
+  "asset": "umg/interfaces/ui_cheatMenu.uexp"
+ },
+ {
+  "namespace": "",
+  "key": "F9506D31426DB5D581A314977E5753CE",
+  "source": "ufo uk Special",
+  "asset": "umg/interfaces/ui_cheatMenu.uexp"
+ },
+ {
+  "namespace": "",
+  "key": "AA892C934725208F2E248BA5A627A173",
+  "source": "ufo barbel Special",
+  "asset": "umg/interfaces/ui_cheatMenu.uexp"
+ },
+ {
+  "namespace": "",
+  "key": "A0C34B734261A014D053C483659D70D4",
+  "source": "ufo calvine Get up",
+  "asset": "umg/interfaces/ui_cheatMenu.uexp"
+ },
+ {
+  "namespace": "",
+  "key": "F016448A47F2289299226489C63075F9",
+  "source": "Toggle sanity ddebug",
+  "asset": "umg/interfaces/ui_cheatMenu.uexp"
+ },
+ {
+  "namespace": "",
+  "key": "DDEFAC414E40B374C2103295F045E5C9",
+  "source": "Get current event objects",
+  "asset": "umg/interfaces/ui_cheatMenu.uexp"
+ },
+ {
+  "namespace": "",
+  "key": "4A47F54E40EB6941B87BFEA777995ADD",
+  "source": "Clear meta paranoia",
+  "asset": "umg/interfaces/ui_cheatMenu.uexp"
+ },
+ {
+  "namespace": "",
+  "key": "F38D90574B16248F4EE1BB8F9A3369C9",
+  "source": "Halloween 2026: Trick or Treat\r\n\r\nHalloween is upon us again, and the player decides to spend it with a dear friend, for a night of spooky happenings and mischief. Or perhaps, the player may brush against something long forgotten, and supernatural, on this evening, a celebration of terror...\r\n\r\nSurely nothing can go wrong, right?",
+  "asset": "umg/interfaces/ui_gamemode.uexp"
+ },
+ {
+  "namespace": "",
+  "key": "B471896B4A6BB7C84F911F8F605ED366",
+  "source": "Halloween 2026",
+  "asset": "umg/interfaces/ui_gamemode.uexp"
+ },
+ {
+  "namespace": "",
+  "key": "38C955DF4DED5E3D799D09ACC96E1AAA",
+  "source": "Sanity system",
+  "asset": "umg/interfaces/ui_gameRulesList.uexp"
+ },
+ {
+  "namespace": "",
+  "key": "06EFDF2F47B535D58728128E075B789E",
+  "source": "Enable sanity system",
+  "asset": "umg/interfaces/ui_gameRulesList.uexp"
+ },
+ {
+  "namespace": "",
+  "key": "B641F7624F38D2439AEF409768B85726",
+  "source": "Enables the sanity system. Player slowly losing sanity when standing in the dark areas, which will cause various events to happen.",
+  "asset": "umg/interfaces/ui_gameRulesList.uexp"
+ },
+ {
+  "namespace": "",
+  "key": "DEF34EF347451E74629669A59A125F49",
+  "source": "Enable sounds",
+  "asset": "umg/interfaces/ui_gameRulesList.uexp"
+ },
+ {
+  "namespace": "",
+  "key": "56CFE69A4A1E597B7786378EAC070506",
+  "source": "Enables audio events.",
+  "asset": "umg/interfaces/ui_gameRulesList.uexp"
+ },
+ {
+  "namespace": "",
+  "key": "7DA06E034D9D97A58F6CC39CA4D673F9",
+  "source": "Enable events",
+  "asset": "umg/interfaces/ui_gameRulesList.uexp"
+ },
+ {
+  "namespace": "",
+  "key": "555438834A8FB208A30109882320F4E7",
+  "source": "Enables events.",
+  "asset": "umg/interfaces/ui_gameRulesList.uexp"
+ },
+ {
+  "namespace": "",
+  "key": "9D78644C4B51A26F2E1532A9736555BC",
+  "source": "Enable heartbeat",
+  "asset": "umg/interfaces/ui_gameRulesList.uexp"
+ },
+ {
+  "namespace": "",
+  "key": "40C8A61E418D5DF00BE57082581C58DE",
+  "source": "Enables heartbeat sound when the sanity is low.",
+  "asset": "umg/interfaces/ui_gameRulesList.uexp"
+ },
+ {
+  "namespace": "",
+  "key": "9D6D31514A40B986AC4493A76984AA4C",
+  "source": "Enable grace period",
+  "asset": "umg/interfaces/ui_gameRulesList.uexp"
+ },
+ {
+  "namespace": "",
+  "key": "C7BDA673488A511B497864A7284B8ECD",
+  "source": "Enables the 7 day period of slowed down sanity drain.",
+  "asset": "umg/interfaces/ui_gameRulesList.uexp"
+ },
+ {
+  "namespace": "",
+  "key": "4E5D3B684F709D81E13B51A563B31303",
+  "source": "Enable damage",
+  "asset": "umg/interfaces/ui_gameRulesList.uexp"
+ },
+ {
+  "namespace": "",
+  "key": "246F0C35428AACACB4ED818EFD3140AB",
+  "source": "Enables an actual damage when the sanity is at the lowest.",
+  "asset": "umg/interfaces/ui_gameRulesList.uexp"
+ },
+ {
+  "namespace": "",
+  "key": "4876EE9A47595273E0822CAF7D9030EC",
+  "source": "\"Nyctophobia\"",
+  "asset": "umg/interfaces/ui_gameRulesList.uexp"
+ },
+ {
+  "namespace": "",
+  "key": "DC06CB924980B476A48AAA8B4EE5C421",
+  "source": "Challenge mode.\r\n10x sanity drain + damage",
+  "asset": "umg/interfaces/ui_gameRulesList.uexp"
+ },
+ {
+  "namespace": "",
+  "key": "87190B1141F779C8E992E5B9B7DBF852",
+  "source": "Enable eye adaptation",
+  "asset": "umg/interfaces/ui_gameRulesList.uexp"
+ },
+ {
+  "namespace": "",
+  "key": "A63D3A9B4B4C8A4AB818E39C24F220E8",
+  "source": "Enables eye adaptation. Makes the area around the player visible if the player is standing in a complete darkness.",
+  "asset": "umg/interfaces/ui_gameRulesList.uexp"
+ },
+ {
+  "namespace": "",
+  "key": "F282FD7648D4002FADCCFD9D9D50D478",
+  "source": "Enable screen blur",
+  "asset": "umg/interfaces/ui_gameRulesList.uexp"
+ },
+ {
+  "namespace": "",
+  "key": "766477E94E196B6F32231E9C6461DD0F",
+  "source": "Enables blurry edges on the screen if the sanity is low.",
+  "asset": "umg/interfaces/ui_gameRulesList.uexp"
+ },
+ {
+  "namespace": "",
+  "key": "592FF86648BB1280CB83C492083CA85C",
+  "source": "Enable screen pulse",
+  "asset": "umg/interfaces/ui_gameRulesList.uexp"
+ },
+ {
+  "namespace": "",
+  "key": "6A4630B9490D4F467B627D90E7576405",
+  "source": "Enables pulsing/bulging of the screen if the sanity is low.",
+  "asset": "umg/interfaces/ui_gameRulesList.uexp"
+ },
+ {
+  "namespace": "",
+  "key": "D75B308B4272BAC674AF71AEE95F2B58",
+  "source": "Deprecated function: dischargeFlashlight",
+  "asset": "umg/interfaces/ui_playerInventory.uexp"
+ },
+ {
+  "namespace": "",
+  "key": "EEEA2C604F2B145706AD959B304CE773",
+  "source": "cast fail\r\nPath: {path}\r\nName: {name}",
+  "asset": "umg/interfaces/ui_resetSave.uexp"
+ },
+ {
+  "namespace": "",
+  "key": "532EF539461EEFAE25964F9744159B15",
+  "source": "invalid save object",
+  "asset": "umg/interfaces/ui_resetSave.uexp"
+ },
+ {
+  "namespace": "",
+  "key": "1237B94144CF2D6A6EB477B3CCFEC8D7",
+  "source": "none current level for area",
+  "asset": "umg/interfaces/ui_saveSlots.uexp"
+ },
+ {
+  "namespace": "",
+  "key": "0A42F5B84D4E86130A52C7A72A5095D4",
+  "source": "Persistent not found",
+  "asset": "umg/interfaces/ui_saveSlots.uexp"
+ },
+ {
+  "namespace": "",
+  "key": "8004C54641AB795080267498051DF083",
+  "source": "area error",
+  "asset": "umg/interfaces/ui_saveSlots.uexp"
+ },
+ {
+  "namespace": "",
+  "key": "2F6A2CD3421456E457FBB0823A06453B",
+  "source": "save error persistent slot not found",
+  "asset": "umg/interfaces/ui_saveSlots.uexp"
+ },
+ {
+  "namespace": "",
+  "key": "41BB4001482A90A49661F69B6201F49F",
+  "source": "save error slot not found",
+  "asset": "umg/interfaces/ui_saveSlots.uexp"
+ },
+ {
+  "namespace": "",
+  "key": "B93C737240F7CCB33ABC6E8546AC32AF",
+  "source": "S U P E R   W A R N I N G",
+  "asset": "umg/interfaces/ui_saveSlots.uexp"
+ },
+ {
+  "namespace": "",
+  "key": "A0E700B2491D1D77BEEE689F92C84F06",
+  "source": "Due to time constraints caused by the halloween event, the size of the event, major changes to the core systems, and other problems that appeared down the line, the main game was UNTESTED.\r\n- You are aware that the story is unstable to play and it might break at any moment, and that you might need a complete save reset in the next version.\r\n- Saves from previous saves WILL NOT WORK due to large quantities of incompatibilities between the two, 0.10.0 and above will use a new save system but will not touch the old save files. You can find them in \"appdata/local/votv/saved/savegames\", and backup the .sav files from old versions.",
+  "asset": "umg/interfaces/ui_saveSlots.uexp"
+ },
+ {
+  "namespace": "",
+  "key": "6EFC1AB24D8EB2384E67A495F27C2F8E",
+  "source": "I agree and i understand",
+  "asset": "umg/interfaces/ui_saveSlots.uexp"
+ },
+ {
+  "namespace": "",
+  "key": "DEE1AC924620A6D7AE92D8B00C69E12A",
+  "source": "Proceed",
+  "asset": "umg/interfaces/ui_saveSlots.uexp"
+ },
+ {
+  "namespace": "",
+  "key": "2F94813E4BD68CFC4985FC86A3CF928D",
+  "source": "preset not found",
+  "asset": "umg/interfaces/ui_settings.uexp"
+ },
+ {
+  "namespace": "",
+  "key": "72CC9F7F4636B375C398568AEFCBEEB8",
+  "source": "Detached: {a}",
+  "asset": "umg/interfaces/ui_settings.uexp"
+ },
+ {
+  "namespace": "",
+  "key": "683541784FA991A017C28CBE7D447DF4",
+  "source": "preset copid to clipboard",
+  "asset": "umg/interfaces/ui_settings.uexp"
+ },
+ {
+  "namespace": "",
+  "key": "A135391D43F0A6677D01E19EBACFB715",
+  "source": "Reset saves",
+  "asset": "umg/interfaces/ui_settings.uexp"
+ },
+ {
+  "namespace": "",
+  "key": "C6F7BD94423C8B6363337AAEFC4D95CF",
+  "source": "Copy preset",
+  "asset": "umg/interfaces/ui_settings.uexp"
+ },
+ {
+  "namespace": "",
+  "key": "35414A3846FFFABAF8C6398CB6CE6961",
+  "source": "Enable fog",
+  "asset": "umg/interfaces/ui_settings.uexp"
+ },
+ {
+  "namespace": "",
+  "key": "25DC272747E25E1260527486AE579529",
+  "source": "Turns the fog or on off completely",
+  "asset": "umg/interfaces/ui_settings.uexp"
+ },
+ {
+  "namespace": "",
+  "key": "A2A01001483F26A38C6F38A38D215429",
+  "source": "Invert hotbar scroll",
+  "asset": "umg/interfaces/ui_settings.uexp"
+ },
+ {
+  "namespace": "",
+  "key": "9F78B3D94F8F19EBAF2250B962D21111",
+  "source": "Inverts the hotbar scrolling direction",
+  "asset": "umg/interfaces/ui_settings.uexp"
+ },
+ {
+  "namespace": "",
+  "key": "324E9CDB45E706E761B9EE9E51C0576B",
+  "source": "Detach attached  objects",
+  "asset": "umg/interfaces/ui_settings.uexp"
+ },
+ {
+  "namespace": "",
+  "key": "D64836624E3E44D152A3529B2A2AA648",
+  "source": "Detaches all objects attached to the player object",
+  "asset": "umg/interfaces/ui_settings.uexp"
+ },
+ {
+  "namespace": "",
+  "key": "0CB0CD764DF8DA7B26640182F04D7100",
+  "source": "Detach",
+  "asset": "umg/interfaces/ui_settings.uexp"
+ },
+ {
+  "namespace": "",
+  "key": "0DCC01B742497C70D9D29082B97384F1",
+  "source": "lookatP: {a}\r\nlookatBounds: {b}\r\nhideBoundingbox: {c}\r\nmin: {min}\r\nsize: {size}",
+  "asset": "umg/interfaces/ui_UI.uexp"
+ },
+ {
+  "namespace": "",
+  "key": "3B8C25BC43FD72E8F0E97B99E4847648",
+  "source": "False",
+  "asset": "umg/interfaces/ui_UI.uexp"
+ },
+ {
+  "namespace": "",
+  "key": "7DA3EEE447B96DFFE62313AA9D3B3731",
+  "source": "False",
+  "asset": "umg/interfaces/ui_UI.uexp"
+ },
+ {
+  "namespace": "",
+  "key": "14747D50471619FFE797C29843945F71",
+  "source": "999.999",
+  "asset": "umg/interfaces/ui_UI.uexp"
+ },
+ {
+  "namespace": "",
+  "key": "D11F7CC9476C4BDE446E9EB0B7C1D3D4",
+  "source": "999.999",
+  "asset": "umg/interfaces/ui_UI.uexp"
+ },
+ {
+  "namespace": "",
+  "key": "BE56E78648365F47AB0E8DAE8170E187",
+  "source": "999.999",
+  "asset": "umg/interfaces/ui_UI.uexp"
+ },
+ {
+  "namespace": "",
+  "key": "EE3CED224A5C3060531DA3941607F9A0",
+  "source": "999.999",
+  "asset": "umg/interfaces/ui_UI.uexp"
+ },
+ {
+  "namespace": "",
+  "key": "857BBD0148FC168291B6A8BCE7AE9F97",
+  "source": "999.999",
+  "asset": "umg/interfaces/ui_UI.uexp"
+ },
+ {
+  "namespace": "",
+  "key": "E37DA284450781356A18F48E20E43302",
+  "source": "999.999",
+  "asset": "umg/interfaces/ui_UI.uexp"
+ },
+ {
+  "namespace": "",
+  "key": "8FC0C27D4EC1DB55B75298B3CAA9B51F",
+  "source": "999.999",
+  "asset": "umg/interfaces/ui_UI.uexp"
+ },
+ {
+  "namespace": "",
+  "key": "CB016C754568154699244395CB6307D7",
+  "source": "Light level lerp",
+  "asset": "umg/interfaces/ui_UI.uexp"
+ },
+ {
+  "namespace": "",
+  "key": "8334E77C44398B485D4F2880AB2B864D",
+  "source": "Drain",
+  "asset": "umg/interfaces/ui_UI.uexp"
+ },
+ {
+  "namespace": "",
+  "key": "6A059D65467E81A9F80F3E81DE7B8FFC",
+  "source": "Drain lerp",
+  "asset": "umg/interfaces/ui_UI.uexp"
+ },
+ {
+  "namespace": "",
+  "key": "BAD6861E4DBEA35E2AA4BA9E274318C9",
+  "source": "Above sanity floor",
+  "asset": "umg/interfaces/ui_UI.uexp"
+ },
+ {
+  "namespace": "",
+  "key": "E16618ED4DD62A947BCB2CA8F1DBC313",
+  "source": "Night vision",
+  "asset": "umg/interfaces/ui_UI.uexp"
+ },
+ {
+  "namespace": "",
+  "key": "109770F6468DAED764084FAD91380082",
+  "source": "Below night vis  floor",
+  "asset": "umg/interfaces/ui_UI.uexp"
+ },
+ {
+  "namespace": "",
+  "key": "7356D4CB4558AC537EAB1BA0C904E41B",
+  "source": "Light level",
+  "asset": "umg/interfaces/ui_UI.uexp"
+ },
+ {
+  "namespace": "",
+  "key": "4B474635463CFC3A257717A1CE5B8BA4",
+  "source": "Insanity event tier",
+  "asset": "umg/interfaces/ui_UI.uexp"
+ },
+ {
+  "namespace": "",
+  "key": "BA90294D487CA8AFC4C2CEAC88E37D88",
+  "source": "Sanity level",
+  "asset": "umg/interfaces/ui_UI.uexp"
+ },
+ {
+  "namespace": "",
+  "key": "C20515D842D14ACEEA6A43AA5A09EC66",
+  "source": "1",
+  "asset": "umg/interfaces/ui_UI.uexp"
+ },
+ {
+  "namespace": "",
+  "key": "4D8D70A04A233F9F20624D8BA42C2022",
+  "source": "2",
+  "asset": "umg/interfaces/ui_UI.uexp"
+ },
+ {
+  "namespace": "",
+  "key": "7EEAFD9846E847CD2FBFD3A991AB6A1E",
+  "source": "3",
+  "asset": "umg/interfaces/ui_UI.uexp"
+ },
+ {
+  "namespace": "",
+  "key": "EEA5DFB84F2D141A33A80889F1DED648",
+  "source": "4",
+  "asset": "umg/interfaces/ui_UI.uexp"
+ },
+ {
+  "namespace": "",
+  "key": "E49EB0CF4B4302D1FACD4B94227ECBCB",
+  "source": "5",
+  "asset": "umg/interfaces/ui_UI.uexp"
+ },
+ {
+  "namespace": "",
+  "key": "1C5B77D94CD2DA2B9339049DAF3A40F4",
+  "source": "6",
+  "asset": "umg/interfaces/ui_UI.uexp"
+ },
+ {
+  "namespace": "",
+  "key": "2E10CFC949FCECD89308C7ABCF3B8A91",
+  "source": "7",
+  "asset": "umg/interfaces/ui_UI.uexp"
+ },
+ {
+  "namespace": "",
+  "key": "5ABFC6734916D17FFE8B1582D3EECCB1",
+  "source": "8",
+  "asset": "umg/interfaces/ui_UI.uexp"
+ },
+ {
+  "namespace": "",
+  "key": "17AA2A90444872A66D26A29E54ADBB33",
+  "source": "9",
+  "asset": "umg/interfaces/ui_UI.uexp"
+ },
+ {
+  "namespace": "",
+  "key": "A8C4B1CB48D633333ED5A995200A035F",
+  "source": "Not enough space",
+  "asset": "umg/test/inventoryComponent.uexp"
+ },
+ {
+  "namespace": "",
+  "key": "3C0BC019422B0116D32DC38B9885829C",
+  "source": "∞",
+  "asset": "umg/test/inventoryComponent.uexp"
+ },
+ {
+  "namespace": "",
+  "key": "81560B704497C5652AF363AEA78D6317",
+  "source": "error no interface",
+  "asset": "umg/test/inventoryComponent.uexp"
+ },
+ {
+  "namespace": "",
+  "key": "C967635C43A1B5387B2F16934FAC1166",
+  "source": "invalid class",
+  "asset": "umg/test/inventoryComponent.uexp"
+ },
+ {
+  "namespace": "",
+  "key": "813134E4489173FCDDCCB9905D4B8CED",
+  "source": "infinite loop safety net: over999",
+  "asset": "umg/test/inventoryComponent.uexp"
+ },
+ {
+  "namespace": "",
+  "key": "6D5882D4489FBC6D0FB5B295CB1C004D",
+  "source": "Cannot put the item in this slot",
+  "asset": "umg/test/inventoryComponent.uexp"
+ },
+ {
+  "namespace": "",
+  "key": "C529132348DFCB5EA77F179D508BDCD7",
+  "source": "Item is not compatible with the current equipment set",
+  "asset": "umg/test/inventoryComponent_player.uexp"
+ },
+ {
+  "namespace": "",
+  "key": "BB1A189841B527B713546A9BAC2D152A",
+  "source": "Wrong equipment slot",
+  "asset": "umg/test/inventoryComponent_player.uexp"
+ },
+ {
+  "namespace": "",
+  "key": "0E06B99941CA802C62DA7B8C2CD16299",
+  "source": "Only one instance of this item can be equipped",
+  "asset": "umg/test/inventoryComponent_player.uexp"
+ },
+ {
+  "namespace": "",
+  "key": "D37890F34A447BF7D061DCAF98368355",
+  "source": "Only one instance of this type can be equipped: Type \"{class}\"",
+  "asset": "umg/test/inventoryComponent_player.uexp"
+ },
+ {
+  "namespace": "",
+  "key": "9AD0F2CB4C49110021CBF68E75B34A6F",
+  "source": "Failed",
+  "asset": "umg/test/ui_FreeLayoutInventory.uexp"
+ },
+ {
+  "namespace": "",
+  "key": "0895AEF44836EEB5A29672820362CC83",
+  "source": "Box select is active",
+  "asset": "umg/test/ui_FreeLayoutInventory.uexp"
+ },
+ {
+  "namespace": "",
+  "key": "0774B116474B08594D5D50AF1811ABD5",
+  "source": "Not enough space",
+  "asset": "umg/test/ui_FreeLayoutInventory.uexp"
+ },
+ {
+  "namespace": "",
+  "key": "121AF1434F56D4125B463192551F5449",
+  "source": "Cannot merge",
+  "asset": "umg/test/ui_FreeLayoutInventory.uexp"
+ },
+ {
+  "namespace": "",
+  "key": "A450101542705FB958DBEF90524723EA",
+  "source": "infinite loop safety net: over999",
+  "asset": "umg/test/ui_FreeLayoutInventory.uexp"
+ },
+ {
+  "namespace": "",
+  "key": "5FC8FBCA4CFEC16476DEC0B5EA85CABD",
+  "source": "!!!no hover over object!!!",
+  "asset": "umg/test/ui_FreeLayoutInventory.uexp"
+ },
+ {
+  "namespace": "",
+  "key": "A3923590465ACF73E8B08FBF693794B6",
+  "source": "5",
+  "asset": "umg/test/ui_FreeLayoutInventory.uexp"
+ },
+ {
+  "namespace": "",
+  "key": "D1B429934F53EBF71C05ED92A19F494F",
+  "source": "damping",
+  "asset": "umg/test/ui_FreeLayoutInventory.uexp"
+ },
+ {
+  "namespace": "",
+  "key": "38ACFDC142ED6342196550BDA9A1861D",
+  "source": "Equipment",
+  "asset": "umg/test/ui_FreeLayoutInventory.uexp"
+ },
+ {
+  "namespace": "",
+  "key": "B68EF806496DBF61E39BB78AD83FAD76",
+  "source": "Close",
+  "asset": "umg/test/ui_FreeLayoutInventory.uexp"
+ },
+ {
+  "namespace": "",
+  "key": "77CC099E4D660B8318426F9424EAFBFF",
+  "source": "99",
+  "asset": "umg/test/ui_FreeLayoutInventory.uexp"
+ },
+ {
+  "namespace": "",
+  "key": "20598E1041397C97BBA49F82EE84774C",
+  "source": "99",
+  "asset": "umg/test/ui_FreeLayoutInventory.uexp"
+ },
+ {
+  "namespace": "",
+  "key": "566AECCD40CF8B8B2D20CDB16C9016A0",
+  "source": "Description:",
+  "asset": "umg/test/ui_FreeLayoutInventory.uexp"
+ },
+ {
+  "namespace": "",
+  "key": "AF279C1C4E02FB40F6CA2482A421D61D",
+  "source": "Left CTRL",
+  "asset": "umg/test/ui_FreeLayoutInventory.uexp"
+ },
+ {
+  "namespace": "",
+  "key": "391A00C6443DFBFF41D043884260500E",
+  "source": "text text text text text text text text text text text text text text text text text text text text text text text text text text text text text text text text text text text text text text text text text text text text text text text text text text text ",
+  "asset": "umg/test/ui_FreeLayoutInventory.uexp"
+ },
+ {
+  "namespace": "",
+  "key": "46F212FA4FCFC251F215C8BBF41F7DC5",
+  "source": "Help",
+  "asset": "umg/test/ui_FreeLayoutInventory.uexp"
+ },
+ {
+  "namespace": "",
+  "key": "2D288A5B47827305438D6484C5834272",
+  "source": "Toggle bullshit",
+  "asset": "umg/test/ui_FreeLayoutInventory.uexp"
+ },
+ {
+  "namespace": "",
+  "key": "FB38A63746144B056BAAD0A11A005377",
+  "source": "Canvas size\r\ncontainer",
+  "asset": "umg/test/ui_FreeLayoutInventory.uexp"
+ },
+ {
+  "namespace": "",
+  "key": "A96C87264E12A5BF965672B69250F095",
+  "source": "/",
+  "asset": "umg/test/ui_FreeLayoutInventory.uexp"
+ },
+ {
+  "namespace": "",
+  "key": "516290BF44DC8E6F6DC023BD217DC58D",
+  "source": "CONTROLS:\r\nLMB - drag items around\r\nDrag item off canvas - drop item\r\nDrag item on item slot - put item in slot\r\nHold Shift - use grid snap\r\nDrag on the background - drag canvas\r\nMouse Scroll - zoom in and out\r\n\r\nDrop item on other item:\r\nWith CTRL - add item to stack\r\nWIth ALT - combine items\r\n\r\nHold shift and click on item:\r\nWith CTRL - take one item from stack\r\nWith SHIFT - take half of the stack\r\n\r\nClick on background with RMB: box select\r\nDrag one item to drag selection\r\nClick on the background to cancel\r\nMIGHT BE GLITCHY!\r\nDo NOT drag box select into container\r\n(still WIP)",
+  "asset": "umg/test/ui_FreeLayoutInventory.uexp"
+ },
+ {
+  "namespace": "",
+  "key": "BD49DC304F26570D6E6148B4B3FBB9C2",
+  "source": "Only not heavy",
+  "asset": "umg/test/ui_FreeLayoutInventory.uexp"
+ },
+ {
+  "namespace": "",
+  "key": "72760A5B4A7DE903391E168EE3609CBF",
+  "source": "X",
+  "asset": "umg/test/ui_FreeLayoutInventory.uexp"
+ },
+ {
+  "namespace": "",
+  "key": "5E479DC0472D1AD53384A58A8F805E74",
+  "source": "Controls and info",
+  "asset": "umg/test/ui_FreeLayoutInventory.uexp"
+ },
+ {
+  "namespace": "",
+  "key": "09EB91714B83E310E2A4E38C9AC53017",
+  "source": "In the inventory:\r\n- Hold LMB on item - drag item\r\n- Hold LMB on the background - drag the inventory\r\n- Mouse wheel - zoom in and out\r\n- Hold RMB on the background - box select\r\n- Hold RMB on the item - take one item from stack\r\n- Hold Ctrl and RMB/LMB - take half of the stack\r\n- Hold Shift - grid snap\r\n- Drag item, hold Ctrl, then drop on the item of the same type - put item in stack\r\n- Hold Alt while dragging the item, put it on a different item - combine/craft items\r\n- Double click - use item (very WIP, currently only \"double click to take the battery from the flashlight\" is implemented)\r\n- Drag and drop item outside the inventory - drop item\r\n- Item description is WIP!\r\n\r\nHotbar and hand controls:\r\n- 1-9 number keys/mouse wheel - scroll through hotbar\r\n- LMB with an item in hand - shoot/attack\r\n- RMB with an item in hand - use item\r\n- T - put/swap item in main and off hand\r\n- Hold R + Click LMB - throw an item in hand\r\n- Hold R + Click RMB - item placement (keep holding R, mouse wheel to rotate, release RMB to place)\r\nWhile looking at the item on the ground:\r\n- Press R - put item in the hotbar\r\n- Hold R - put item in the inventory\r\n\r\nLeftmost slot with a hand icon - off hand slot, additional storage slot for quick access/combined use of items (WIP).\r\nSlot 9 - slot stays ALWAYS empty, does not auto select the hotbar slot when the item is picked up.\r\n\r\nNote: the new inventory system is still WIP so it might be glitchy, and the control scheme is not finished, feedback is appreciated.",
+  "asset": "umg/test/ui_FreeLayoutInventory.uexp"
+ },
+ {
+  "namespace": "",
+  "key": "95809D6D4829164B1DFCEFAB9C30E926",
+  "source": "Velocity damping",
+  "asset": "umg/test/ui_FreeLayoutInventory.uexp"
+ },
+ {
+  "namespace": "",
+  "key": "762F911E41E745B2310DD4B82AC8FFFA",
+  "source": "Item name",
+  "asset": "umg/test/ui_FreeLayoutInventory.uexp"
+ },
+ {
+  "namespace": "",
+  "key": "F95140BC4F312B04D402BFADBDDC9C57",
+  "source": "Item amount",
+  "asset": "umg/test/ui_FreeLayoutInventory.uexp"
+ },
+ {
+  "namespace": "",
+  "key": "DA3678E1404F351251F189A30DBC783F",
+  "source": "Canvas size\r\nplayer",
+  "asset": "umg/test/ui_FreeLayoutInventory.uexp"
+ },
+ {
+  "namespace": "",
+  "key": "5A4D93A04B15E843289BC295F121A05F",
+  "source": "Spawn last item",
+  "asset": "umg/test/ui_FreeLayoutInventory.uexp"
+ },
+ {
+  "namespace": "",
+  "key": "90773D5B4C4D63BA301909B62FD9C6A7",
+  "source": "Item stack",
+  "asset": "umg/test/ui_FreeLayoutInventory.uexp"
+ },
+ {
+  "namespace": "",
+  "key": "E03CC66B40E1DFB1DE6454ACDEB6ECD8",
+  "source": "9",
+  "asset": "umg/test/ui_FreeLayoutInventory.uexp"
+ },
+ {
+  "namespace": "",
+  "key": "40CD51AA405C3927A8FB09AC3A3A4CC6",
+  "source": "[{a}]",
+  "asset": "umg/test/uicomp_FLI_canvas.uexp"
+ },
+ {
+  "namespace": "",
+  "key": "260A5EB443B5CDFD0A90B88B3023718D",
+  "source": "Inventory: {a}",
+  "asset": "umg/test/uicomp_FLI_canvas.uexp"
+ },
+ {
+  "namespace": "",
+  "key": "C739B35F4D6E7A9F8B43CA8BAC0A4EB3",
+  "source": "Box select is active",
+  "asset": "umg/test/uicomp_FLI_canvas.uexp"
+ },
+ {
+  "namespace": "",
+  "key": "C18395E344444AE8F947EDAD4A4F367E",
+  "source": "name",
+  "asset": "umg/test/uicomp_FLI_canvas.uexp"
+ },
+ {
+  "namespace": "",
+  "key": "66C61BFE41CFFCA493392EA51F8B131B",
+  "source": "Stack items",
+  "asset": "umg/test/uicomp_FLI_canvas.uexp"
+ },
+ {
+  "namespace": "",
+  "key": "FC2573C640066E53678098A84CFACD51",
+  "source": "Canvas: Player",
+  "asset": "umg/test/uicomp_FLI_canvas.uexp"
+ },
+ {
+  "namespace": "",
+  "key": "41511A1A4C7315012DB18B9CF1DB17CA",
+  "source": ">>",
+  "asset": "umg/test/uicomp_FLI_canvas.uexp"
+ },
+ {
+  "namespace": "",
+  "key": "55AE6DBD43CA4755803A9F86364109C8",
+  "source": "999",
+  "asset": "umg/test/uicomp_FLI_canvas.uexp"
+ },
+ {
+  "namespace": "",
+  "key": "8A9C74B944C2CC172BB83FB6F0A26B03",
+  "source": "999",
+  "asset": "umg/test/uicomp_FLI_canvas.uexp"
+ },
+ {
+  "namespace": "",
+  "key": "082E999B4F28601A1F50618029AE7C0E",
+  "source": "/",
+  "asset": "umg/test/uicomp_FLI_canvas.uexp"
+ },
+ {
+  "namespace": "",
+  "key": "8B5A80E24E99F3F25175A3825C8CEA63",
+  "source": "Sort items",
+  "asset": "umg/test/uicomp_FLI_canvas.uexp"
+ },
+ {
+  "namespace": "",
+  "key": "1A6611E444F97F699FECECADC0265667",
+  "source": "Items cannot be stacked",
+  "asset": "umg/test/uicomp_FLI_item.uexp"
+ },
+ {
+  "namespace": "",
+  "key": "6E3DDB0F47020248791C078A9C700ECC",
+  "source": "name empty",
+  "asset": "umg/test/uicomp_FLI_item.uexp"
+ },
+ {
+  "namespace": "",
+  "key": "BEEA81B248F4037A88B4D0806F276D85",
+  "source": "\"tag\"",
+  "asset": "umg/test/uicomp_FLI_item.uexp"
+ },
+ {
+  "namespace": "",
+  "key": "B19D5A644BD38117A4F3CA9C23459D94",
+  "source": "name",
+  "asset": "umg/test/uicomp_FLI_item.uexp"
+ },
+ {
+  "namespace": "",
+  "key": "DF54F0904FDC68D883BE6FBA3D42374C",
+  "source": "Slot cannot be occupied",
+  "asset": "umg/test/uicomp_FLI_itemSlot.uexp"
+ },
+ {
+  "namespace": "",
+  "key": "666C0C1A4EC5D3217D001AB62256C085",
+  "source": "Slot is busy",
+  "asset": "umg/test/uicomp_FLI_itemSlot.uexp"
+ },
+ {
+  "namespace": "",
+  "key": "DF9CF0BD442A1B9DFCE9C891030B3838",
+  "source": "Cannot put this item in this slot",
+  "asset": "umg/test/uicomp_FLI_itemSlot.uexp"
+ },
+ {
+  "namespace": "",
+  "key": "D274D75A4AE38F0146766A92BE040F6C",
+  "source": "Not enough space",
+  "asset": "umg/test/uicomp_FLI_itemSlot.uexp"
+ },
+ {
+  "namespace": "",
+  "key": "AEE7653641DDC8FB0E77148786683731",
+  "source": "Cannot stack",
+  "asset": "umg/test/uicomp_FLI_itemSlot.uexp"
+ },
+ {
+  "namespace": "",
+  "key": "58E4C2364F6FE0846068A6926E42A7C7",
+  "source": "Slot can contain only one instance",
+  "asset": "umg/test/uicomp_FLI_itemSlot.uexp"
+ },
+ {
+  "namespace": "",
+  "key": "2E1F77DF4E126B5477A746912BFE99D7",
+  "source": "x{a}",
+  "asset": "umg/test/uicomp_FLI_itemSlot.uexp"
+ },
+ {
+  "namespace": "",
+  "key": "846F0327461D524E162E4EBFE67E1C9C",
+  "source": "x999",
+  "asset": "umg/test/uicomp_FLI_itemSlot.uexp"
+ },
+ {
+  "namespace": "",
+  "key": "1D9006A14683DBC82FB8BD9559FF2433",
+  "source": "9",
+  "asset": "umg/test/uicomp_FLI_itemSlot.uexp"
+ },
+ {
+  "namespace": "",
+  "key": "EAC4A8EE4F7D57E77B6E15BAF3F68599",
+  "source": "99",
+  "asset": "umg/test/uicomp_FLI_itemSlot.uexp"
+ },
+ {
+  "namespace": "",
+  "key": "D90B34F84D8B8B69EDD3DAA492380657",
+  "source": "99",
+  "asset": "umg/test/uicomp_FLI_itemSlot.uexp"
+ },
+ {
+  "namespace": "",
+  "key": "1449876747BEDD19B05F0B80CE7C8D93",
+  "source": "-",
+  "asset": "umg/test/uicomp_FLI_itemSlot.uexp"
+ },
+ {
+  "namespace": "",
+  "key": "40E11C0844405053757771B3568F1462",
+  "source": "A box with ammo. Now try to find a gun :)",
+  "asset": "main/lib.uexp"
+ },
+ {
+  "namespace": "",
+  "key": "0B1205964A7565DC4C83CDB5F4EFA62B",
+  "source": "Name: [{name}]\r\nID: {id}\r\nLevel: {lvl}\r\nSize: {size} MB{iscopy}",
+  "asset": "main/lib.uexp"
+ },
+ {
+  "namespace": "",
+  "key": "47D7E7C04FBC1E8474EFD4AFB2B118A3",
+  "source": "Base level: {baseLevel}\r\nCurrent level: {currentLevel}\r\nMap: {map}\r\nCurrent save slot: {currentSave}\r\nSave folder: {saveFolder}\r\nLoaded objects: {loaded}\r\nSpawned objects: {spawned}\r\n\r\nSave file current level: {save_currentLevel}\r\nSave file area: {save_area}",
+  "asset": "main/mainGamemode.uexp"
+ },
+ {
+  "namespace": "",
+  "key": "35F90A2F487D81DF610C1CAC0A7B16E1",
+  "source": "Collect/hold item",
+  "asset": "main/datatables/list_keybinds.uexp"
+ },
+ {
+  "namespace": "",
+  "key": "914C0CE74C950F6231700E94301092C0",
+  "source": "A default hamburger. Made out of meat scraps like the rest of the burgers.",
+  "asset": "main/datatables/list_props.uexp"
+ },
+ {
+  "namespace": "",
+  "key": "CEAE1D13466D7FEE15709791E79C58AA",
+  "source": "A box with ammo. Now try to find a gun. :)",
+  "asset": "main/datatables/list_props.uexp"
+ },
+ {
+  "namespace": "",
+  "key": "3E8B02C242A8F9CB9C82D585DAE101AA",
+  "source": "Debug spawner for trash piles\r\n0 - metal\r\n1 - paper\r\n2 - plastic\r\n3 - wood\r\n4 - elec\r\n5 - gore\r\n6 - organic\r\n7 - rubber\r\n8 - glass\r\n9 - dirt\r\n10 - ash\r\n11 - coal",
+  "asset": "main/datatables/list_tools.uexp"
+ },
+ {
+  "namespace": "",
+  "key": "736E730740E7978E48A0B2A24BF8C5EA",
+  "source": "{pin}: {a}",
+  "asset": "objects/prop_cablecomponent.uexp"
+ },
+ {
+  "namespace": "",
+  "key": "4FFEDD4E480E456A736E86B7D61550AE",
+  "source": "Contribution and credit:\r\n-Wolfeni: main menu music, time dependent ambient tracks, altar ambience\r\n-BenjaGames: time dependent ambient tracks (old)\r\n-Anna Lazarev\\Musearys: game over music\r\n-DerBall - violent play testing\r\n-Monique Sanctifier: Co-Founder / Head of 3D Development\r\n-Alex3: SFX\r\n-IDKY (Hannah): Illustrations\\art\\Lead Artist\r\n-HolyMollyTheArir: ariral-gray graffiti\r\n-Siiri Uppa: ariral doodle graffitis\r\n-Lumpy Touch: signals redesign - Faces, Fesh, Hairy, Mettus, Lizard\r\n-Krinkels, Cheshyre: madness combat grunt + OST\r\n-Tomas Kuprinskas (SentientYeet): Technical Systems Developer\r\n-Chubokway: proofreading/Lead Writer\r\n-Lucarius: cave ost, rozital ship sound loop\r\n-loopsdaloop/Loop2D: arts and illustrations,  designs\r\n-Vesper Akiiri - Head of QA/PR\r\n-styhi: teethy ariral (the unfathomable one)\r\n-Vitos21: Halloween main menu OST, MKerfur OST, FTank OST\r\n-pecora: arts and illustrations, designs\r\n-Tammasun - stylized dev campfire models",
+  "asset": "umg/interfaces/ui_credits.uexp"
+ },
+ {
+  "namespace": "",
+  "key": "7FF2ABDD47CB4DA42DB37BAE275A9FAF",
+  "source": "Voice acting:\r\n-Lavaimp: Kerfur\r\n\r\nHalloween VA:\r\n   -Main characters: Vargskelethor Joel, Vinny Vinesauce\r\n   -Trick or treat guest VA: Incyn, MonikaCinnyRoll, RubixRaptor, TaggTheOtter, The Librarian, Alphena, RokoTheClown, Jolly Wangcore, Grimmi, Angry Udder, MAXX, OverEzEggs, Ironmouse, Neomi\r\n   -Trick or treat bonus VA: Echo, Kashka, LanitiCallahan, Marshmallow, Sasha, Sneaky, SentientYeet, Azure, FluufAlpaca",
+  "asset": "umg/interfaces/ui_credits.uexp"
+ },
+ {
+  "namespace": "",
+  "key": "4BA430BB409FF7009D809C91FB3E8D52",
+  "source": "Halloween (legacy)\r\nNote: this is a pre 2026 halloween event.\r\n\r\n!!! IMPORTANT !!!\r\nThis gamemode contains spoilers for the story mode, if this is your first time playing the game - do not play this gamemode right now.\r\n\r\nVery spooky much scary. Spooky atmosphere, always night, red ambience, green mist, and ominous blue moon. \r\nCollect all 13 pumpkins to win the GRAND prize!\r\nWatch out for the entities lurking in the dark evil woods!",
+  "asset": "umg/interfaces/ui_gamemode.uexp"
+ },
+ {
+  "namespace": "",
+  "key": "CC8EBD52477EB702F5C5BB8E5ACCFB4F",
+  "source": "Halloween\r\n(Legacy)",
+  "asset": "umg/interfaces/ui_gamemode.uexp"
+ },
+ {
+  "namespace": "",
+  "key": "250FC4424F4DF9784D1BE9A400F9BB41",
+  "source": "Challenge mode.\r\nStepping on the grass deals damage.",
+  "asset": "umg/interfaces/ui_gameRulesList.uexp"
+ },
+ {
+  "namespace": "",
+  "key": "E61BCF8C475761E2F670BAAC9154BA7F",
+  "source": "Could not load the slot {a}\r\nFile not found",
+  "asset": "umg/interfaces/ui_saveSlots.uexp"
+ },
+ {
+  "namespace": "",
+  "key": "4200825D42AA98D13F9C2E86D074EBF3",
+  "source": "99999999999",
+  "asset": "umg/test/ui_FreeLayoutInventory.uexp"
+ }
+]
